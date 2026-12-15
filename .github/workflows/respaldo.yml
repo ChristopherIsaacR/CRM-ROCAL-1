@@ -1,0 +1,34 @@
+name: Respaldo diario de la base
+
+# Corre todos los días a las 02:00 de la Ciudad de México (08:00 UTC) y
+# también a mano desde la pestaña Actions, con "Run workflow".
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+jobs:
+  respaldar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar el cliente de Postgres
+        run: pip install --quiet "psycopg[binary]>=3.2"
+
+      - name: Sacar el respaldo
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/respaldo_db.py
+
+      - name: Guardar el respaldo
+        uses: actions/upload-artifact@v4
+        with:
+          name: respaldo-crm-${{ github.run_id }}
+          path: respaldo/
+          retention-days: 90
+          if-no-files-found: error

@@ -1,0 +1,737 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CC ROCAL MX</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#183084"><meta name="color-scheme" content="light">
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 Roboto,"Helvetica Neue",Arial,sans-serif;color:#333;min-height:100vh;display:flex;flex-direction:column}
+a{color:#183084;text-decoration:none;cursor:pointer}.w{width:100%;max-width:1140px;margin:auto;padding:0 15px}main{flex:1}
+nav{background:#183084;position:sticky;top:0;z-index:20}nav .w{display:flex;align-items:center;min-height:50px;overflow:visible}
+nav a{color:#c3cbe4;padding:0 15px;line-height:50px;display:block;font-size:13px;white-space:nowrap}nav a.on,nav a:hover{color:#fff;background:#0f2057}
+.brand{display:flex;align-items:center;margin-right:14px;padding:0 16px 0 0}.brand img{height:30px;display:block;filter:brightness(0) invert(1)}.lgw{--eo:cubic-bezier(.23,1,.32,1);--tinta:#0b1222;--azul:#183084;--oro:#c9a227;--dis:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;min-height:100vh;display:grid;grid-template-columns:1.08fr 1fr;background:#fff}.lgp{position:relative;overflow:hidden;display:grid;place-items:center;padding:48px;background:radial-gradient(120% 95% at 18% 12%,#24449f 0%,#183084 42%,#0a1538 100%)}.lgp .rej{position:absolute;inset:-2px;opacity:.5;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 46px),repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 46px);-webkit-mask-image:radial-gradient(85% 70% at 30% 30%,#000 25%,transparent 75%);mask-image:radial-gradient(85% 70% at 30% 30%,#000 25%,transparent 75%);animation:deriva 30s ease-in-out infinite alternate}@keyframes deriva{to{transform:translate3d(-22px,-14px,0)}}.lgp .marca{position:absolute;width:62%;right:-14%;bottom:-16%;opacity:.07;transform:rotate(-8deg)}.lgp .dentro{position:relative;max-width:360px;width:100%}.lgp img.firma{width:100%;max-width:292px;filter:brightness(0) invert(1);display:block}.lgp .hr{display:block;width:58px;height:2px;background:var(--oro);margin:28px 0 20px;transform-origin:left;border-radius:2px}.lgp .ley{color:#aebbe4;font:300 15px/1.6 var(--dis);margin:0;max-width:300px}.lgp .ley b{color:#fff;font-weight:600}.lgp .sello{position:absolute;left:48px;bottom:34px;color:#7d8dbe;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase}.lgf{display:grid;place-items:center;padding:40px 26px}.lgc{width:100%;max-width:338px}.lgc .ceja{display:flex;align-items:center;gap:9px;color:var(--oro);font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;margin:0 0 14px}.lgc .ceja:before{content:"";width:18px;height:1px;background:var(--oro)}.lgc h1{font:300 34px/1.1 var(--dis);letter-spacing:-.025em;color:var(--tinta);margin:0 0 8px}.lgc h1 b{font-weight:700}.lgc .pie{color:#7b8292;font-size:13.5px;margin:0 0 30px}.lgc label{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8d94a3;margin:0 0 18px}.lgc input{display:block;width:100%;max-width:none;margin-top:7px;padding:11px 13px;font:400 14.5px inherit;color:var(--tinta);letter-spacing:0;text-transform:none;border:1px solid #dfe2ea;border-radius:8px;background:#fcfcfd;transition:border-color 160ms ease,box-shadow 160ms ease,background 160ms ease}.lgc input:hover{border-color:#c6cbd8}.lgc input:focus{outline:0;background:#fff;border-color:var(--azul);box-shadow:0 0 0 3px rgba(24,48,132,.13),0 1px 2px rgba(11,18,34,.05)}.lgb{width:100%;display:flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:8px;background:var(--azul);color:#fff;font:600 14px inherit;letter-spacing:.02em;padding:12px;cursor:pointer;margin-top:6px;box-shadow:0 1px 2px rgba(11,18,34,.14);transition:transform 160ms var(--eo),background 160ms ease,box-shadow 160ms ease}.lgb .fl{transition:transform 220ms var(--eo)}.lgb:hover{background:#1f3da5;box-shadow:0 4px 14px rgba(24,48,132,.26)}.lgb:hover .fl{transform:translateX(4px)}.lgb:active{transform:scale(.975)}.lgb[disabled]{opacity:.72;cursor:default;transform:none;box-shadow:none}.lgb[disabled] .fl{transform:none}.lgc .err{display:flex;gap:8px;color:#9d3b36;background:#fdf3f2;border:1px solid #f3dcda;border-radius:8px;padding:9px 12px;font-size:13px;margin:16px 0 0;opacity:0;transform:translateY(-5px);transition:opacity 180ms ease,transform 180ms var(--eo)}.lgc .err:before{content:"!";font-weight:700;color:#c0564f}.lgc .err.se{opacity:1;transform:none}.lgc .nota{color:#a2a8b6;font-size:11.5px;margin:26px 0 0;border-top:1px solid #eef0f4;padding-top:16px}.sube{opacity:0;transform:translateY(12px);animation:sube 460ms var(--eo) forwards}@keyframes sube{to{opacity:1;transform:none}}.raya{opacity:0;transform:scaleX(0);animation:raya 420ms var(--eo) .18s forwards}@keyframes raya{to{opacity:1;transform:scaleX(1)}}@media(max-width:860px){.lgw{grid-template-columns:1fr}.lgp{min-height:0;padding:30px 26px 26px}.lgp .sello{display:none}.lgp img.firma{max-width:206px}.lgp .hr{margin:18px 0 14px}.lgp .ley{font-size:13.5px}.lgf{padding:30px 26px 44px}.lgc h1{font-size:29px}}@media(prefers-reduced-motion:reduce){.lgp .rej{animation:none}.lgb .fl{transition:none}.sube,.raya{transform:none;animation:aparece 220ms ease forwards}@keyframes aparece{to{opacity:1}}}.sp{flex:1}.bd{background:#d9534f;color:#fff;border-radius:9px;padding:1px 6px;font-size:10px}
+.dd{position:relative}.dd>div{display:none;position:absolute;background:#fff;box-shadow:0 6px 12px #0003;min-width:240px;z-index:30;padding:5px 0;border:1px solid #0002}.dd:hover>div,.dd:focus-within>div{display:block}.dd.r>div{right:0;min-width:190px}
+.dd>div a{color:#333;line-height:28px;padding:0 20px;font-size:14px;background:none}.dd>div a:hover{background:#f5f5f5;color:#333}.dd hr{border:0;border-top:1px solid #e5e5e5;margin:6px 0}
+.bc{display:flex;gap:8px;align-items:stretch;margin:18px 0 22px}.lg{width:37px;min-width:37px;height:34px;background:#183084;border-radius:4px;display:grid;place-items:center}.lg img{height:22px;display:block}
+.bc ol{flex:1;background:#f5f5f5;border-radius:4px;padding:7px 15px;margin:0;list-style:none;display:flex;gap:6px;font-size:13px;color:#777;flex-wrap:wrap}.bc li+li:before{content:"/";padding-right:6px;color:#ccc}.bc b{color:#666}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}h1{font-weight:300;font-size:30px;margin:0 0 6px}h2{font-weight:400;font-size:18px}
+.bt{border:1px solid #ccc;background:#fff;padding:5px 11px;font-size:12px;border-radius:3px;cursor:pointer;color:#333;display:inline-block}.bt:hover{background:#f0f0f0}.bt.p{background:#183084;color:#fff;border-color:#122a6e}.bt.p:hover{background:#1f3da5}.bt.i{background:#5bc0de;color:#fff;border-color:#46b8da}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;border:1px solid #ddd;font-size:13px}th{font-weight:700;color:#183084;text-align:left;padding:9px 8px;border-bottom:2px solid #ddd;white-space:nowrap}label{position:relative}.ojo{position:absolute;right:8px;bottom:9px;font-size:11px;color:#777;cursor:pointer;-webkit-user-select:none;user-select:none;background:#fff;padding:0 3px}.ojo:hover{color:#183084;text-decoration:underline}th.or{cursor:pointer;-webkit-user-select:none;user-select:none}th.or:hover{text-decoration:underline}th .fl{color:#999;font-weight:400}td{padding:9px 8px;border-top:1px solid #ddd;vertical-align:top}tbody tr:nth-child(odd) td{background:#f9f9f9}.m{color:#999;font-size:12px;margin:14px 0}.rt{text-align:right}
+.lb{padding:2px 7px;border-radius:3px;font-size:11px;color:#fff;display:inline-block}.Llamada{background:#5bc0de}.Cita{background:#f0ad4e}.Email{background:#8e6fd8}.Actividad{background:#183084}.WhatsApp{background:#2ecc71}.Video{background:#d9534f}.Grupo{background:#777}.Seg{background:#5bc0de}.Comp{background:#5cb85c}.Fall{background:#d9534f}
+.cnt{display:inline-block;border-radius:14px;color:#fff;padding:0 11px;font-size:22px;vertical-align:middle;margin-left:6px;background:#183084}
+.al{background:#fcf8e3;border:1px solid #faebcc;color:#8a6d3b;padding:14px 18px;margin-top:18px;border-radius:3px;font-size:13px}
+.dash{display:grid;grid-template-columns:1fr 330px;gap:36px}.cal{display:grid;grid-template-columns:60px repeat(7,1fr);border:1px solid #ddd;font-size:12px}.cal div{border-top:1px solid #ddd;padding:7px 4px;min-height:33.5px}.cal .h{font-weight:700;text-align:center;border:0;min-height:0;padding:12px 4px}.cal .t{text-align:right;padding-right:10px}.cal .g{background:#f5f5f5;border-left:1px dashed #ddd}.cal .y{background:#fffbd6}
+.st{border:1px solid #ddd;width:100%}.st div{display:flex;justify-content:space-between;padding:10px 11px;border-top:1px solid #ddd;font-weight:700;color:#777;font-size:13px;text-transform:uppercase}.st div:first-child{border:0}.st a{color:inherit}
+.pl{border-radius:12px;padding:1px 9px;color:#fff;font-size:12px}.sel{border:1px solid #ccc;padding:7px 10px;display:flex;justify-content:space-between;margin-bottom:12px}
+.lay{display:grid;grid-template-columns:295px 1fr;gap:35px}.sd{border:1px solid #ddd;align-self:start}.sd a{display:block;padding:12px 20px;color:#333;border-top:1px solid #ddd}.sd a:first-child{border:0}.sd a.on{background:#3d8bcd;color:#fff}
+.fm label{display:grid;grid-template-columns:150px 1fr;gap:15px;align-items:center;margin:0 0 12px;font-weight:700;font-size:13px}.fm.n label{grid-template-columns:220px 1fr}
+input,select,textarea{border:1px solid #ccc;border-radius:3px;padding:6px 10px;font:13px inherit;width:100%;max-width:370px;background:#fff;color:#333}textarea{min-height:90px}input[type=radio],input[type=checkbox]{width:auto}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:4px 30px;margin-bottom:20px}.f2 div{display:grid;grid-template-columns:160px 1fr;gap:12px}.f2 b{text-align:right}
+.tb{display:flex;gap:2px;margin:26px 0 20px;flex-wrap:wrap}.tb a{background:#f5f5f5;padding:11px 15px;color:#555;font-size:13px}.tb a.on{background:#fff;border:1px solid #ccc;border-bottom-color:#183084;color:#183084}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 40px;margin-top:20px}.cards a{font-size:24px;font-weight:300}.cards p{font-size:12px;color:#555;margin:6px 0}
+.ch{height:170px;border-bottom:1px solid #ddd;border-left:1px solid #ddd;margin:20px 0 10px 30px;position:relative}.ch:after{content:"";position:absolute;left:0;right:0;bottom:0;border-top:2px solid #0a84d9}
+.emp{background:#f5f5f5;border:1px solid #ddd;color:#ccc;font:700 22px Arial;text-align:center;padding:40px;border-radius:3px}
+.mo{position:fixed;inset:0;background:#0007;z-index:50;display:flex;justify-content:center;align-items:flex-start;padding:30px 10px;overflow:auto}.mo>div{background:#fff;width:100%;max-width:600px;border-radius:5px;box-shadow:0 5px 20px #0006}.mo h3{margin:0;padding:15px;font-weight:400;font-size:18px;border-bottom:1px solid #e5e5e5}.mo .bo{padding:20px}.mo .ft{padding:15px;text-align:right;border-top:1px solid #e5e5e5}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;font-size:12px;font-weight:700}.gal i{display:block;height:90px;border:2px solid #ddd;margin-bottom:6px;background:linear-gradient(#fff 60%,#ccc 60%,#ccc 80%,#fff 80%)}
+.pruf{position:fixed;top:0;left:0;width:100%;box-sizing:border-box;z-index:50;letter-spacing:.06em}.pru{background:repeating-linear-gradient(135deg,#8a6d00 0 14px,#7a6000 14px 28px);color:#fff;text-align:center;padding:7px 12px;font:700 11px/1.4 Arial;letter-spacing:.12em;text-transform:uppercase}footer{background:#f5f5f5;padding:24px 0;color:#777;margin-top:50px}footer .w{display:flex;justify-content:space-between}
+@media(max-width:800px){.dash,.lay,.f2,.cards{grid-template-columns:1fr}.fm label,.fm.n label{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}nav .w{overflow-x:auto}.dd>div{position:fixed;left:8px;right:8px;top:52px}}
+/* ---- Hoja de cotización con el membrete de ROCAL ---- */
+.doc{max-width:820px;margin:0 auto 30px;background:#fff;color:#222;font-size:12.5px;line-height:1.5}
+.doc .mb{display:flex;align-items:center;gap:20px;border-bottom:3px solid #183084;padding-bottom:12px}
+.doc .mb img{height:58px;width:auto}
+.doc .mb .em{flex:1;text-align:right;font-size:10.5px;line-height:1.45;color:#555}
+.doc .mb .em b{display:block;font-size:12px;color:#183084;letter-spacing:.4px}
+.doc .lema{font-style:italic;color:#183084;font-size:11px;text-align:right;margin:6px 0 0}
+.doc h2{color:#183084;font-size:19px;font-weight:700;margin:22px 0 2px;letter-spacing:.5px}
+.doc .meta{display:flex;justify-content:space-between;gap:24px;margin:14px 0 18px}
+.doc .caja{flex:1;border:1px solid #dcdfe6;border-radius:3px;padding:10px 13px}
+.doc .caja h4{margin:0 0 6px;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#183084}
+.doc table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:12px}
+.doc thead th{background:#183084;color:#fff;text-align:left;padding:8px 10px;font-weight:600;font-size:11px;letter-spacing:.3px}
+.doc tbody td{border-bottom:1px solid #e6e8ec;padding:8px 10px;vertical-align:top}
+.doc tbody tr:nth-child(even){background:#f7f8fa}
+.doc .num{text-align:right;white-space:nowrap}
+.doc .tot{margin:14px 0 0 auto;width:290px}
+.doc .tot div{display:flex;justify-content:space-between;padding:5px 10px}
+.doc .tot .gran{background:#183084;color:#fff;font-weight:700;font-size:14px;border-radius:3px;margin-top:4px}
+.doc .notas{margin-top:22px;border-left:3px solid #183084;padding:2px 0 2px 12px;font-size:11px;color:#555}
+.doc .pie{border-top:2px solid #183084;margin-top:28px;padding-top:9px;font-size:10px;color:#666;text-align:center;line-height:1.6}
+.doc .firma{margin-top:44px;text-align:center;font-size:11px}
+.doc .firma span{display:inline-block;border-top:1px solid #888;padding-top:5px;min-width:270px}
+@media print{nav,.bc,.noimp{display:none!important}body{background:#fff}main{padding:0}
+.doc{max-width:none;margin:0;font-size:11.5px}.w{padding:0;max-width:none}
+.doc tbody tr{page-break-inside:avoid}.doc .pie{position:fixed;bottom:0;left:0;right:0}}
+</style></head><body><div id="app"></div>
+<script>
+const K='crm-rocal',$=s=>document.querySelector(s);
+let D={p:[],c:[]},S={contacts:[],opps:[],actions:[],notes:[],products:[],stages:[],sources:[],goals:[],schedules:[],quotes:[],users:[],log:[]},ME=null,ACT=[],TODAY=[],FUT=[],ST=[];
+const MES="enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(" "),KINDS=["Llamada","Cita","Email","Actividad","WhatsApp","Video Llamada","Grupo"];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])),fmt=d=>{const x=d?new Date(d):0;if(!x||isNaN(x))return "";const a=x.getFullYear();return x.getDate()+" de "+MES[x.getMonth()]+(a!=new Date().getFullYear()?" de "+a:"")},money=n=>"$"+Number(n||0).toLocaleString("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2}),stg=n=>(ST.find(s=>s[0]==n)||[0,"Seguimiento"])[1],sc=n=>({Seguimiento:"Seg",Completado:"Comp",Fallido:"Fall"})[stg(n)]||"Seg";
+async function api(u,m,b){if(OFF&&m&&u!="/api/login")throw "Sin conexión: no se pueden guardar cambios";const r=await fetch(u,{method:m||"GET",headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});if(r.status==401&&u!="/api/login"){ME=null;throw 401}const j=await r.json().catch(()=>({}));if(!r.ok)throw j.error||r.status;return j}
+function adapt(){const cn=id=>S.contacts.find(c=>c.id==id)||{};S.contacts.forEach(c=>c.name=c.company||((c.first||"")+" "+(c.last||"")).trim());
+const ops=id=>S.opps.filter(o=>o.contact_id==id).length,fu=id=>S.actions.filter(a=>a.contact_id==id&&!a.done).length,ph=c=>esc(c.phone||c.cell||"");
+D.p=S.contacts.filter(c=>c.type=="prospect").map(c=>[esc(c.name),ph(c),ops(c.id),fu(c.id),fmt(c.updated),fmt(c.created),c.id]);
+D.c=S.contacts.filter(c=>c.type=="client").map(c=>[esc(c.name),esc(c.email),ph(c),fmt(c.updated),fmt(c.created),c.id]);
+ST=S.stages.map(s=>[s.name,s.type]);const n=new Date(),t0=new Date(n.getFullYear(),n.getMonth(),n.getDate()),t1=new Date(+t0+864e5);
+const row=a=>{const c=cn(a.contact_id),o=S.opps.find(x=>x.id==a.opp_id)||{};return[esc(c.name),fmt(c.created),esc(o.name),esc(a.description),fmt(a.scheduled),a.kind,a.scheduled,a.id]},open=S.actions.filter(a=>!a.done);
+ACT=open.filter(a=>new Date(a.scheduled)<t0).map(row);TODAY=open.filter(a=>{const d=new Date(a.scheduled);return d>=t0&&d<t1}).map(row);FUT=open.filter(a=>new Date(a.scheduled)>=t1).map(row)}
+// Eficacia = completadas / agendadas del periodo. Puntualidad = de las
+// completadas, las cerradas en o antes de su fecha. Periodo: del mes pasado a hoy.
+function STATS(){const h=new Date(),ini=new Date(h.getFullYear(),h.getMonth()-1,1),
+ac=(S.actions||[]).filter(a=>{const x=new Date(a.scheduled);return a.scheduled&&!isNaN(x)&&x>=ini&&x<=h}),
+hechas=ac.filter(a=>+a.done),
+aTiempo=hechas.filter(a=>{const s=new Date(a.scheduled),u=new Date(a.updated||a.created);
+return !isNaN(u)&&u<=new Date(s.getFullYear(),s.getMonth(),s.getDate(),23,59,59)}),
+pct=(n,d)=>d?Math.round(n*100/d):null;
+return{ac,hechas,aTiempo,ef:pct(hechas.length,ac.length),pu:pct(aTiempo.length,hechas.length)}}
+const pctCol=p=>p==null?"#222":p>=80?"#3c763d":p>=50?"#f0ad4e":"#d9534f",pctTxt=p=>p==null?"–":p+"%";
+let OFF=false;async function load(){S=await api("/api/state");if(MAILOK===null)mailEstado();OFF=false;const u=S.users.find(x=>x.id==(ME||{}).id);if(u)ME={...ME,...u};adapt();try{localStorage.crm=JSON.stringify({me:ME,S})}catch(e){}}
+const done=async id=>{await api("/api/actions/"+id,"PUT",{done:1});await load();route()},out=async()=>{await api("/api/logout","POST").catch(()=>0);try{delete localStorage.crm}catch(e){}ME=null;login()},
+addNote=async id=>{const t=$("#nt").value.trim();if(!t)return;await api("/api/notes","POST",{contact_id:id,text:t});await load();route()},edit=id=>mod("Editar",null,id),
+saveProf=async()=>{const o={};document.querySelectorAll(".fm [name]").forEach(e=>o[e.name]=e.value);try{await api("/api/profile","PUT",o);await load();alert("Perfil actualizado");route()}catch(e){alert(e)}},chpass=async()=>{try{await api("/api/password","POST",{old:$("#p1").value,new:$("#p2").value});alert("Contraseña actualizada")}catch(e){alert(e)}},
+imp=async()=>{const f=$("#imp").files[0];if(!f)return;const fd=new FormData();fd.append("file",f);const r=await fetch("/api/import",{method:"POST",body:fd}),j=await r.json();alert(r.ok?"Importados: "+j.imported:j.error);await load();route()};
+const TL={Seg:"Seguimiento",Comp:"Completado",Fall:"Fallido"},cl=(t,k)=>`<span class="lb ${k||t}">${t}</span>`;
+const NAV=[["dashboard","Dashboard"],["campaigns","Campañas"],["prospects","Prospectos"],["clients","Clientes"],["projects","Oportunidades"],["reporting","Reportes"]];
+const CAMP=[["campaigns","Campañas de Venta"],["campaign_add","Nueva campaña"],0,["email_marketing","Email Marketing"],["mailout_add","Nuevo envío de Email Marketing"],0,["autofollows","Autofollows"],["autofollow_add","Nuevo autofollow"],["follow_ups","Follow-Ups"],0,["worklists","Worklists"],["worklist_add","Nueva worklist"],["mail_templates","Plantillas de correo"]];
+// Paginacion real. La pagina se guarda por vista+tabla, asi que cambiar de
+// pantalla no arrastra el numero de pagina de otra.
+let PGN={},PGSZ=+(localStorage.pgsz||20);
+const pgKey=h=>location.hash+"|"+h.length+"|"+(h[0]||""),
+pgIr=(k,n)=>{PGN[k]=n;route();window.scrollTo(0,0)},
+pgTam=n=>{PGSZ=+n;try{localStorage.pgsz=PGSZ}catch(e){}PGN={};route()};
+// Ordenar al picar el encabezado. Igual que la paginacion, se guarda por
+// vista+tabla, para que ordenar una lista no mueva la de otra pantalla.
+let ORD={};
+const ordIr=(k,i)=>{const a=ORD[k];ORD[k]=a&&a[0]==i?[i,-a[1]]:[i,1];PGN[k]=1;route();window.scrollTo(0,0)};
+// Las celdas llegan como HTML ya armado, asi que el valor para comparar hay
+// que sacarlo del texto: pesos, tamanos de archivo y fechas en español no se
+// ordenan bien como texto.
+const soloTexto=c=>String(c==null?"":c).replace(/<[^>]*>/g," ").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();
+const UNI={b:1,kb:1024,mb:1048576};
+const valorDe=c=>{const t=soloTexto(c);
+if(!t)return "";
+let m=t.match(/^(\d+(?:\.\d+)?)\s*(B|KB|MB)$/i);
+if(m)return +m[1]*UNI[m[2].toLowerCase()];
+m=t.match(/^(\d{1,2}) de ([a-zñáéíóú]+)(?: de (\d{4}))?$/i);
+if(m){const mes=MES.indexOf(m[2].toLowerCase());
+if(mes>=0)return (m[3]?+m[3]:new Date().getFullYear())*10000+(mes+1)*100+(+m[1])}
+const n=t.replace(/[$\s,]/g,"");
+if(n!==""&&!isNaN(n))return +n;
+return t.toLocaleLowerCase("es")};
+const compara=(a,b)=>{const x=valorDe(a),y=valorDe(b);
+if(typeof x=="number"&&typeof y=="number")return x-y;
+// Lo vacio siempre al final, se ordene como se ordene.
+if(x==="")return 1;if(y==="")return -1;
+return String(x).localeCompare(String(y),"es")};
+const T=(h,r,x)=>{const ko=pgKey(h),kko=ko.replace(/\\/g,"\\\\").replace(/'/g,"\\'"),o=ORD[ko];
+if(o&&o[0]<h.length)r=r.slice().sort((a,b)=>o[1]*compara(a[o[0]],b[o[0]]));
+const tot=r.length;let filas=r,pie="";
+if(x!==0){const k=pgKey(h),np=Math.max(1,Math.ceil(tot/PGSZ));
+const p=Math.min(Math.max(1,PGN[k]||1),np);PGN[k]=p;
+const ini=(p-1)*PGSZ,fin=Math.min(ini+PGSZ,tot);filas=r.slice(ini,fin);
+const kk=k.replace(/\\/g,"\\\\").replace(/'/g,"\\'");
+const bot=(t,a,on)=>a?`<a class="bt${on?" p":""}" href="javascript:pgIr('${kk}',${a})">${t}</a>`:`<span class="bt" style="opacity:.4">${t}</span>`;
+let nums="";for(let i=Math.max(1,p-2);i<=Math.min(np,p+2);i++)nums+=bot(i,i==p?0:i,i==p)+" ";
+pie=`<p class=m style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+<span>Mostrando ${tot?ini+1:0}–${fin} de ${tot} registro(s).</span>
+${np>1?`<span>${bot("«",p>1&&p-1)} ${nums}${bot("»",p<np&&p+1)}</span><span>Página ${p} de ${np}</span>`:""}
+<span style="margin-left:auto">Por página:
+<select style="width:auto;display:inline-block;padding:3px 6px" onchange="pgTam(this.value)">
+${[20,50,100,500].map(n=>`<option ${n==PGSZ?"selected":""}>${n}</option>`).join("")}</select></span></p>`}
+return `<div class=tw><table><thead><tr>${h.map((a,i)=>`<th class=or onclick="ordIr('${kko}',${i})" title="Ordenar por esta columna">${a}<span class=fl>${o&&o[0]==i?(o[1]>0?" ▲":" ▼"):" ⇅"}</span></th>`).join("")}</tr></thead><tbody>${filas.map(a=>`<tr>${a.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${pie}`};
+const H=(t,a,b)=>`<div class=hd><h1>${t}</h1><div>${a||""}</div></div>${b}`;
+const bt=(t,h,c)=>`<a class="bt ${c||""}" href="${h||"javascript:void 0"}">${t}</a>`;
+const VER=i=>`<span class="bt" onclick="location.hash='prospect/${i}'">Ver</span> <span class="bt" onclick="edit(${i})">Editar</span>`;
+const SIDE=(items,cur,pre)=>`<div class=sd>${items.map(([k,t])=>`<a class="${k==cur?"on":""}" href="#${pre}/${k}">${t}</a>`).join("")}</div>`;
+const CF=[["general","Configuración"],["usuarios","Usuarios"],["grupos","Grupos"],["campos_op","Campos de Oportunidades"],["tipos","Tipos de Oportunidades"],["etapas","Etapas de Venta"],["horarios","Horarios"],["campos_cl","Campos de Clientes"],["campos_pr","Campos de Prospectos"],["importar","Importar"],["exportar","Exportar"],["fuentes","Fuentes"],["integraciones","Integraciones"],["plantillas","Plantillas de Cotización"],["cartera","Cartera Eliminada"]];
+const PF=[["perfil","Perfil"],["notif","Notificaciones"],["pass","Contraseña"],["google","Calendario de Google"],["outlook","Calendario de Outlook"],["smtp","SMTP Externo"],["email","Email"],["firma","Firma de Correo"]];
+const inp=(l,v,t)=>`<label>${l}<input ${t?`type=${t}`:""} value="${v||""}"></label>`,sel=(l,o)=>`<label>${l}<select>${o.map(x=>`<option>${x}</option>`).join("")}</select></label>`;
+const cfg={
+general:()=>["Configuración",`<div class="tb"><a class=on>General</a><a>Cotizaciones</a><a>Módulos</a><a>Facturación</a><a>Información</a></div><div class="fm n">${inp("Logotipo de la empresa","logorocalazul.png")}${inp("* Nombre de la empresa","CC ROCAL MX")}${inp("crm.rocal.mx/a/","")}${sel("Administrador general",S.users.filter(u=>u.role=="admin").map(u=>u.name))}${sel("Inicio de semana",["Lunes","Domingo"])}${sel("Estadísticas del dashboard",["Bimensual","Mensual"])}<label>Cotizaciones<input type=checkbox checked></label><label>Criterios de búsqueda<input type=checkbox checked></label>${bt("Guardar ajustes","#","p")}</div>`],
+usuarios:()=>["Usuarios",T(["Nombre","Tipo","Correo","Acciones"],S.users.map(u=>[esc(u.name),cl(u.role=="admin"?"Administrador":"Vendedor","Actividad"),esc(u.email)+(u.active?"":" (desactivado)"),`<a class=bt href="javascript:mod('Editar usuario',null,${u.id})">Editar</a> ${u.id==ME.id?"":`<a class=bt href="javascript:delU(${u.id})">Eliminar</a>`}`])),bt("+ Nuevo Usuario","javascript:mod('Nuevo usuario')")],
+grupos:()=>PANT_GRUPOS(),
+campos_op:()=>CAMPOS("opp","Campos de oportunidades"),
+tipos:()=>PANT_TIPOS(),
+etapas:()=>["Etapas de Venta",T(["Nombre","Tipo",""],S.stages.map(s=>[`<input id=sn${s.id} value="${esc(s.name)}" onchange="stSave(${s.id})">`,`<select id=sty${s.id} onchange="stSave(${s.id})">${["Seguimiento","Completado","Fallido"].map(t=>`<option ${t==s.type?"selected":""}>${t}</option>`).join("")}</select>`,`<a href="javascript:cfgDel('stages',${s.id})" style="color:#d9534f">✕</a>`]),0),bt("+ Nueva Etapa de Venta","javascript:cfgNew('stages')")],
+horarios:()=>["Horarios",T(["Nombre","Inicio","Fin","Días",""],S.schedules.map(h=>[`<input id=hn${h.id} value="${esc(h.name)}" onchange="hSave(${h.id})">`,`<input id=hi${h.id} type=time step=1 value="${esc(h.start)}" onchange="hSave(${h.id})">`,`<input id=hf${h.id} type=time step=1 value="${esc(h.end)}" onchange="hSave(${h.id})">`,`<input id=hd${h.id} value="${esc(h.days)}" onchange="hSave(${h.id})">`,`<a href="javascript:cfgDel('schedules',${h.id})" style="color:#d9534f">✕</a>`]),0),bt("+ Nuevo Horario","javascript:cfgNew('schedules')")],
+campos_cl:()=>CAMPOS("client","Campos de clientes"),
+campos_pr:()=>CAMPOS("prospect","Campos de prospectos"),
+importar:()=>["Importa una base de datos",`<div class=emp style="padding:130px 20px;border:2px dashed #ddd">Selecciona un archivo CSV (columnas: type, company, first, last, email, phone…)<br><input type=file id=imp accept=.csv style="margin-top:14px"><br><br><span class="bt p" onclick="imp()">Sube tu archivo</span></div>`,bt("Historial")],
+exportar:()=>["Exportar todo",`<hr><a class=bt href="/api/export">Exportar clientes y prospectos</a>`],
+fuentes:()=>["Fuentes Configuración",T(["Fuente",""],S.sources.map(x=>[`<input value="${esc(x.name)}" onchange="srSave(${x.id},this.value)">`,`<a href="javascript:cfgDel('sources',${x.id})" style="color:#d9534f">✕</a>`]),0),bt("+ Nueva fuente","javascript:cfgNew('sources')")],
+integraciones:()=>["Integraciones",`<div class=cards>${[["Facebook","Sincroniza leads y páginas"],["TikTok","Conecta formularios de leads"],["Cliengo","Importa leads via chatbot"],["Formularios Web","Widgets de contacto personalizados"],["API","API REST del CRM"],["Spumer","Vincula leads de WhatsApp"],["Inteligencia Artificial","Activa funciones con IA"]].map(x=>`<div style="border:1px solid #ddd;padding:12px"><a>${x[0]}</a><p>${x[1]}</p></div>`).join("")}</div>`],
+plantillas:()=>PANT_PLANT(),
+cartera:()=>["Cartera Eliminada",(S.trash||[]).length?T(["Nombre","Email","Teléfono","Tipo","Creado","Eliminado","Acciones"],(S.trash||[]).map(c=>[esc(c.company||((c.first||"")+" "+(c.last||"")).trim()),esc(c.email),esc(c.phone||c.cell),cl(c.type=="client"?"Cliente":"Prospecto","Grupo"),fmt(c.created),fmt(c.updated),`<a class=bt href="javascript:trRest(${c.id})">Restaurar</a> ${ME.role=="admin"?`<a class=bt style="color:#d9534f" href="javascript:trDel(${c.id})">Eliminar para siempre</a>`:""}`]),0):`<div class=emp>La papelera está vacía.</div>`]};
+const prof={
+perfil:()=>["Mi perfil personal",`<div class="fm">${fi("Usuario (correo de acceso)","email",ME.email,"email")}${fi("* Nombre","name",ME.name)}${fi("Teléfono","phone",ME.phone)}${fi("Celular","cell",ME.cell)}${sel("Idioma",["Español"])}${sel("Zona horaria",["America/Mexico_City"])}${sel("Moneda en Dashboard",["Peso mexicano (MXN)"])}<span class="bt p" onclick="saveProf()">Actualizar perfil</span></div>`],
+notif:()=>["Notificaciones",`<div class="tb"><a class=on>Configuración</a><a>Recordatorios</a><a>Seguridad</a><a>Informes por correo</a></div><div class=f2>${["Consultoría","Seguimiento","Envío de cotización","Anticipo y firma de contrato","Ejecución del servicio","Servicio post venta","Completado","Seguimiento largo plazo","No interesado","Sin contacto","Cliente asignado","Cliente eliminado","Cliente editado","Nuevo cliente","Nueva nota de cliente","Nuevo documento"].map(x=>`<div><b>${x}</b><span><label><input type=checkbox> Escritorio</label> <label><input type=checkbox> Indicador</label></span></div>`).join("")}</div>`],
+pass:()=>["Contraseña",`<div class="fm"><label>Contraseña actual<input id=p1 type=password></label><label>Nueva contraseña (8+)<input id=p2 type=password></label><span class="bt p" onclick="chpass()">Guardar</span></div>`],
+google:()=>["Calendario de Google",bt("Inicia sesión con Google","#","p")],outlook:()=>["Calendario de Outlook",bt("Inicia sesión con Outlook","#","p")],
+smtp:()=>["Configuración de SMTP externo",`<div class="fm">${sel("Proveedor",["Gmail"])}${inp("* Email")}${inp("Contraseña","","password")}<label>Verificar SMTP<a>Enviar correo de prueba</a></label>${bt("Guardar Configuración","#","p")}</div>`],
+email:()=>["Verificar Correo de Usuario",`<div class=emp style="color:#333;font:300 17px Arial;background:#eee"><h2 style="font-size:28px">Verifica tu correo electrónico</h2>Necesitamos confirmar que el correo electrónico <b>${esc(ME.email)}</b> existe y se encuentra activo.<br><br><a class="bt" style="background:#f0ad4e;color:#fff;font-size:17px;padding:12px 20px">Enviar correo de validación</a></div>`],
+firma:()=>["Firma de Correo",`<textarea style="max-width:100%;min-height:220px"></textarea><p>${bt("Cancelar")} ${bt("Guardar firma","#","p")}</p>`]};
+const REP=[["actividades","Reporte de Actividades","Reporte general de las llamadas y citas creadas, asignadas y completadas por los vendedores."],["oportunidades","Reporte de Oportunidades","Reporte detallado de las oportunidades en seguimiento, finalizadas exitosamente y fallidas."],["cartera","Reporte de Cartera","Reporte general de los clientes y prospectos creados por los vendedores."],["cotizaciones","Reporte de Cotizaciones","Reporte general de las cotizaciones creadas y enviadas por los vendedores."],["productos","Reporte de Productos","Reporte de productos cotizados, independiente de la cotización a la que pertenezcan."],["autofollows","Reporte de Autofollows","Reporte autofollows activos asignados a clientes y prospectos"],["vendedores","Reporte de vendedores","Reporte de las actividades y rendimiento general de los vendedores."],["mails","Reporte de Correos","Reporte detallado de correos electrónicos enviados desde el CRM."]];
+const actRow=a=>[`${a[0]}<br><small>${a[1]}</small>`,a[2],cl("Seguimiento","Seg"),a[3],esc((ME||{}).name),a[4],cl(a[5],a[5]=="Video Llamada"?"Video":a[5])+` <span class=bt onclick="done(${a[7]})">✔</span>`];
+const ACH=["Nombre / Creado","Oportunidad","Etapa de Venta","Seguimiento / Creado","Usuario Asignado","Agendado","Tipo de Acción"];
+// Redactar y enviar correo. MAILOK se consulta una vez por carga para avisar
+// si el servidor de correo todavia no esta configurado.
+let MAILOK=null,CO=null;
+const mailEstado=async()=>{try{MAILOK=await api("/api/mail/estado")}catch(e){MAILOK={listo:false}}};
+// Si una variable no tiene valor se deja la etiqueta tal cual, para que se
+// vea el hueco en vez de mandar "Cotizacion  por ." sin que nadie lo note.
+const vars=(txt,c,q)=>{const val={nombre:(c.first||c.name||"").trim(),empresa:c.company||c.name||"",
+folio:q?("#"+q.folio):"",total:q?money(q.total):"",yo:(ME||{}).name||""};
+return String(txt||"").replace(/\{\{\s*(nombre|empresa|folio|total|yo)\s*\}\}/gi,
+(m,k)=>val[k.toLowerCase()]||m)};
+const coPlantilla=i=>{const p=(S.mail_templates||[]).find(x=>x.id==+i);if(!p)return;
+const c=(S.contacts||[]).find(x=>x.id==CO.contact_id)||{},q=(S.quotes||[]).find(x=>x.id==CO.quote_id);
+CO.subject=vars(p.subject,c,q);CO.body=vars(p.body,c,q);route()},
+coEnviar=async()=>{const b={contact_id:CO.contact_id||null,quote_id:CO.quote_id||null,
+to:($("#cpara")||{}).value||"",subject:($("#casunto")||{}).value||"",body:($("#ccuerpo")||{}).value||""};
+if(!b.to.includes("@"))return alert("Escribe el correo del destinatario.");
+const cid=b.contact_id;
+try{await api("/api/emails","POST",b);alert("Correo enviado.");CO=null;await load();
+location.hash=cid?("#prospect/"+cid):"#dashboard";route()}
+catch(e){alert("No se pudo enviar.\n\n"+e)}};
+function correo(a){const p=String(a||"").split("-"),cid=+p[0]||0,qid=+p[1]||0;
+const c=(S.contacts||[]).find(x=>x.id==cid)||{},q=qid?(S.quotes||[]).find(x=>x.id==qid):null;
+if(!CO||CO.contact_id!==cid||CO.quote_id!==qid)CO={contact_id:cid,quote_id:qid,
+subject:q?`Cotización ${q.folio} — ${ROCAL.nombre}`:"",
+body:q?`<p>Buen día${c.first?" "+esc(c.first):""},</p>
+<p>Le comparto la cotización ${q.folio}${q.title?" — "+esc(q.title):""}, por un total de <b>${money(q.total)} ${esc(q.currency||"MXN")}</b>.</p>
+<p>Quedo al pendiente de cualquier duda.</p>
+<p>${esc((ME||{}).name||"")}<br>${esc(ROCAL.nombre)}</p>`:""};
+const aviso=MAILOK&&!MAILOK.listo?`<div class=al>El correo todavía no está configurado en el servidor: faltan las variables <b>SMTP_HOST</b> y <b>MAIL_FROM</b>. Puedes redactar, pero el envío va a fallar.</div>`:"";
+return `<div class=hd><h1>Enviar correo</h1></div>${aviso}
+<div class=f2>
+<div><b>Para</b><input id=cpara value="${esc(c.email||"")}" placeholder="correo@cliente.com"></div>
+<div><b>Plantilla</b><select onchange="coPlantilla(this.value)"><option value="">— elegir —</option>${(S.mail_templates||[]).map(x=>`<option value="${x.id}">${esc(x.name)}</option>`).join("")}</select></div>
+</div>
+<p><b>Asunto</b><br><input id=casunto value="${esc(CO.subject)}" style="max-width:640px"></p>
+<p><b>Mensaje</b> <small style="color:#777">acepta HTML</small><br><textarea id=ccuerpo rows=12 style="max-width:100%;font-family:inherit">${esc(CO.body)}</textarea></p>
+<p>${bt("Enviar","javascript:coEnviar()","p")} ${bt("Cancelar","#prospect/"+cid)}
+${MAILOK&&MAILOK.listo?`<small style="color:#777;margin-left:10px">Se envía desde ${esc(MAILOK.de)}</small>`:""}</p>`}
+// Busqueda global: barre contactos, oportunidades, actividades, cotizaciones y
+// productos. Trabaja sobre lo que el usuario ya tiene cargado, asi que respeta
+// el aislamiento: un vendedor nunca encuentra lo que no es suyo.
+let BQ="";
+const bqIr=()=>{BQ=($("#bq")||{}).value?$("#bq").value.trim().toLowerCase():"";route()};
+function buscar(){
+const caja=`<div class=hd><h1>Buscar</h1></div>
+<p><input id=bq value="${esc(BQ)}" placeholder="Nombre, empresa, teléfono, correo, folio…" style="width:380px;display:inline-block" onkeydown="if(event.key=='Enter')bqIr()" autofocus> ${bt("Buscar","javascript:bqIr()","p")}</p>`;
+if(!BQ)return caja+`<div class=emp>Escribe algo y presiona Enter.</div>`;
+const tiene=(...xs)=>xs.filter(Boolean).join(" ").toLowerCase().includes(BQ),
+nom=id=>esc(((S.contacts||[]).find(c=>c.id==id)||{}).name||"—"),
+cs=(S.contacts||[]).filter(c=>tiene(c.name,c.company,c.first,c.last,c.email,c.phone,c.cell,c.position,c.city,c.state,c.source,c.notes)),
+os=(S.opps||[]).filter(o=>tiene(o.name,o.description,o.stage,o.kind)),
+ac=(S.actions||[]).filter(a=>tiene(a.description,a.kind,a.result)),
+qs=(S.quotes||[]).filter(q=>tiene(q.title,q.contact_name,String(q.folio))),
+ps=(S.products||[]).filter(p=>tiene(p.name,p.sku,p.line,p.description));
+const tot=cs.length+os.length+ac.length+qs.length+ps.length;
+if(!tot)return caja+`<div class=emp>Sin resultados para “${esc(BQ)}”.</div>`;
+const bloque=(t,n,html)=>n?`<h3 style="margin:22px 0 6px;font-weight:400;color:#183084">${t} <span class=cnt style="font-size:15px;padding:0 8px">${n}</span></h3>`+html:"";
+return caja+`<p style="color:#777">${tot} resultado(s) para “${esc(BQ)}”.</p>`+
+bloque("Clientes y prospectos",cs.length,T(["Nombre","Tipo","Teléfono","Correo","Ciudad"],cs.map(c=>[`<a href="#prospect/${c.id}">${esc(c.name)}</a>`,c.type=="client"?"Cliente":"Prospecto",esc(c.phone||c.cell||"—"),esc(c.email||"—"),esc(c.city||"—")]),0))+
+bloque("Oportunidades",os.length,T(["Oportunidad","Cliente","Etapa","Proyección"],os.map(o=>[esc(o.name),`<a href="#prospect/${o.contact_id}">${nom(o.contact_id)}</a>`,esc(o.stage),money(o.projection)]),0))+
+bloque("Actividades",ac.length,T(["Contacto","Tipo","Agendada","Descripción"],ac.map(a=>[`<a href="#prospect/${a.contact_id}">${nom(a.contact_id)}</a>`,a.kind?cl(a.kind,a.kind=="Video Llamada"?"Video":a.kind):"—",fmt(a.scheduled),esc((a.description||"").slice(0,70))]),0))+
+bloque("Cotizaciones",qs.length,T(["Folio","Título","Cliente","Total",""],qs.map(q=>[q.folio,esc(q.title),esc(q.contact_name||"—"),money(q.total),`<a class=bt href="#cot/${q.id}">Ver hoja</a>`]),0))+
+bloque("Productos",ps.length,T(["Producto","SKU","Precio"],ps.map(p=>[esc(p.name),esc(p.sku||"—"),money(p.price)]),0))}
+// Editor de cotizaciones con varias partidas. QL guarda lo que se esta
+// editando; cada cambio vuelve a pintar la vista con route().
+let QL=null;
+const qlProd=id=>(S.products||[]).find(p=>p.id==id)||{},
+qlImp=l=>(+qlProd(l.product_id).price||0)*(+l.qty||0)*(1-(+l.discount||0)/100),
+qlSet=(i,c,v)=>{if(i<0)QL[c]=c=="tax"?Math.max(0,Math.min(100,+v||0)):v;
+else QL.lineas[i][c]=c=="product_id"?+v:Math.max(0,+v||0);route()},
+qlAdd=()=>{QL.lineas.push({product_id:(S.products[0]||{}).id,qty:1,discount:0});route()},
+qlDel=i=>{QL.lineas.splice(i,1);if(!QL.lineas.length)qlAdd();else route()},
+qlCancel=()=>{QL=null;location.hash="#quoted"},
+qlSave=async()=>{const b={contact_id:+QL.contact_id,title:QL.title||"",tax:+QL.tax||0,
+items:QL.lineas.filter(l=>l.product_id).map(l=>({product_id:+l.product_id,qty:+l.qty||0,discount:+l.discount||0}))};
+if(!b.items.length)return alert("Agrega al menos un producto.");
+try{const id=QL.id;if(id)await api("/api/quotes/"+id,"PUT",b);else await api("/api/quotes","POST",b);
+QL=null;await load();location.hash="#quoted";route()}catch(e){alert(e)}},
+qlBorrar=async id=>{if(!confirm("¿Eliminar esta cotización? No se puede deshacer."))return;
+try{await api("/api/quotes/"+id,"DELETE");await load();route()}catch(e){alert(e)}};
+function cotEdit(id){id=+id||0;
+if(!QL||QL.id!==id){const q=id?(S.quotes||[]).find(x=>x.id==id):null;
+if(id&&!q)return `<div class=emp>No encontré esa cotización.</div><p><a href="#quoted">Regresar</a></p>`;
+QL={id,contact_id:q?q.contact_id:((S.contacts||[])[0]||{}).id,title:q?q.title:"",
+tax:q?(+q.tax||0):16,
+lineas:id?(S.quote_items||[]).filter(x=>x.quote_id==id).map(x=>({product_id:x.product_id,qty:+x.qty||1,discount:+x.discount||0})):[]};
+if(!QL.lineas.length)QL.lineas.push({product_id:((S.products||[])[0]||{}).id,qty:1,discount:0})}
+const sub=QL.lineas.reduce((s,l)=>s+qlImp(l),0),iva=sub*(+QL.tax||0)/100;
+const opc=(arr,sel,etiq)=>arr.map(o=>`<option value="${o.id}" ${o.id==sel?"selected":""}>${esc(etiq(o))}</option>`).join("");
+return `<div class=hd><h1>${QL.id?"Editar cotización":"Nueva cotización"}</h1></div>
+<div class=f2>
+<div><b>* Cliente</b><select onchange="qlSet(-1,'contact_id',this.value)">${opc(S.contacts||[],QL.contact_id,c=>c.name)}</select></div>
+<div><b>Título</b><input value="${esc(QL.title)}" onchange="qlSet(-1,'title',this.value)" placeholder="Opcional"></div>
+<div><b>Impuesto %</b><input type=number min=0 max=100 step=0.01 value="${QL.tax}" onchange="qlSet(-1,'tax',this.value)"></div>
+</div>
+${T(["Producto","Cantidad","Desc. %","Importe",""],QL.lineas.map((l,i)=>[
+`<select onchange="qlSet(${i},'product_id',this.value)">${opc(S.products||[],l.product_id,p=>p.name+" — "+money(p.price))}</select>`,
+`<input type=number min=0 step=0.01 style="max-width:110px" value="${l.qty}" onchange="qlSet(${i},'qty',this.value)">`,
+`<input type=number min=0 max=100 step=0.01 style="max-width:110px" value="${l.discount}" onchange="qlSet(${i},'discount',this.value)">`,
+money(qlImp(l)),
+`<a href="javascript:qlDel(${i})" style="color:#d9534f" title="Quitar partida">✕</a>`]),0)}
+<p>${bt("+ Agregar partida","javascript:qlAdd()")}</p>
+<div class=st style="width:320px;margin-left:auto">
+<div><span>Subtotal</span><b>${money(sub)}</b></div>
+<div><span>Impuesto (${+QL.tax||0}%)</span><b>${money(iva)}</b></div>
+<div><span>TOTAL</span><b style="color:#183084">${money(sub+iva)}</b></div></div>
+<p style="margin-top:18px">${bt("Guardar","javascript:qlSave()","p")} ${bt("Cancelar","javascript:qlCancel()")}</p>`}
+// Hoja de cotización con el membrete de ROCAL. Se imprime o se guarda como PDF
+// desde el navegador; el CSS de @media print esconde el menú y los botones.
+const ROCAL={nombre:"CONSULTORÍA Y CONSTRUCCIONES ROCAL",dir:"Director General: Ing. Luis A. Romero Carrillo",
+rfc:"RFC: ROCL891225D13 · Cédula Profesional 09092107",
+lema:"“Innovando y creando propuestas de valor para tu proyecto”",
+pie:["Calle 5 de Mayo No. 197, San Nicolás, San Pablo del Monte, Tlaxcala, C.P. 90930",
+"Cel: 2228257268 · Oficina: (222) 589 62 20 · Cel 2: 2211936804",
+"ccrocal@gmail.com · Instagram: @CcRocal · Facebook: Consultoría y Construcciones ROCAL"]};
+function cotDoc(id){const q=(S.quotes||[]).find(x=>x.id==id);
+// La plantilla no cambia el membrete, que es el real: cambia el texto de
+// encabezado y el de pie, que es lo que de verdad varia entre cotizaciones.
+const pl=q?((S.quote_templates||[]).find(x=>x.id==q.template_id)||{}):{};
+if(!q)return `<div class=emp>No encontré esa cotización.</div><p><a href="#quoted">Regresar</a></p>`;
+const it=(S.quote_items||[]).filter(x=>x.quote_id==q.id),
+c=(S.contacts||[]).find(x=>x.id==q.contact_id)||{},
+imp=x=>(+x.price||0)*(+x.qty||0)*(1-(+x.discount||0)/100),
+sub=it.reduce((s,x)=>s+imp(x),0),iva=Math.round(((+q.total||0)-sub)*100)/100,
+f=d=>{const x=d?new Date(d):new Date();return x.getDate()+" de "+MES[x.getMonth()]+" de "+x.getFullYear()};
+return `<p class=noimp style="text-align:right;margin:0 0 10px">${bt("Imprimir o guardar PDF","javascript:window.print()","p")} ${bt("✉ Enviar por correo","#correo/"+q.contact_id+"-"+q.id)} ${bt("Regresar","#quoted")} <select onchange="qtSet(${q.id},this.value)" style="width:auto;max-width:220px"><option value="">— sin plantilla —</option>${QT().filter(x=>+x.visible).map(x=>`<option value="${x.id}" ${x.id==q.template_id?"selected":""}>${esc(x.name)}</option>`).join("")}</select></p>
+<div class=doc>
+<div class=mb><img src="logo-rocal.png" alt="ROCAL"><div class=em><b>${ROCAL.nombre}</b>${esc(ROCAL.dir)}<br>${esc(ROCAL.rfc)}</div></div>
+<p class=lema>${esc(ROCAL.lema)}</p>
+<h2>COTIZACIÓN</h2>
+${pl.header?`<p class=lema style="font-style:normal">${esc(pl.header)}</p>`:""}
+<div class=meta>
+<div class=caja><h4>Cliente</h4><b>${esc(c.name||q.contact_name||"—")}</b>
+${c.position?"<br>"+esc(c.position):""}${c.address?"<br>"+esc(c.address):""}
+${c.city||c.state?"<br>"+esc([c.city,c.state].filter(Boolean).join(", ")):""}
+${c.phone||c.cell?"<br>Tel: "+esc(c.phone||c.cell):""}${c.email?"<br>"+esc(c.email):""}</div>
+<div class=caja><h4>Datos de la cotización</h4>
+<b>Folio ${q.folio}</b><br>${esc(q.title||"")}<br>Fecha: ${f(q.created)}<br>Moneda: ${esc(q.currency||"MXN")}<br>Estado: ${esc(q.stage||"Enviada")}</div></div>
+<table><thead><tr><th style="width:46%">Concepto</th><th class=num>Cant.</th><th class=num>P. unitario</th><th class=num>Desc.</th><th class=num>Importe</th></tr></thead>
+<tbody>${it.length?it.map(x=>`<tr><td>${esc(x.name)}</td><td class=num>${+x.qty||0}</td><td class=num>${money(x.price)}</td><td class=num>${+x.discount?(+x.discount)+"%":"—"}</td><td class=num>${money(imp(x))}</td></tr>`).join(""):`<tr><td colspan=5>Esta cotización no tiene partidas.</td></tr>`}</tbody></table>
+<div class=tot><div><span>Subtotal</span><span>${money(sub)}</span></div>
+${iva>0?`<div><span>Impuesto</span><span>${money(iva)}</span></div>`:""}
+<div class=gran><span>TOTAL</span><span>${money(q.total)} ${esc(q.currency||"MXN")}</span></div></div>
+<div class=notas>Precios en ${esc(q.currency||"MXN")}. Vigencia de 15 días naturales a partir de la fecha de emisión.<br>
+Cualquier trabajo no descrito en esta cotización se presupuesta por separado.</div>
+<div class=firma><span>${esc(ROCAL.dir.replace("Director General: ",""))}<br><small>Director General</small></span></div>
+${pl.footer?`<div class=notas>${esc(pl.footer)}</div>`:""}
+<div class=pie>${ROCAL.pie.map(esc).join("<br>")}</div>
+</div>`}
+// Gráfica de barras en SVG, sin dependencias.
+const barras=(d,f=n=>n)=>{d=d.filter(x=>+x[1]);if(!d.length)return"";
+// Si todas las etiquetas empiezan igual, quita el prefijo comun: si no, se ven identicas.
+let et=d.map(x=>String(x[0]));
+if(et.length>1){let p=0;while(p<et[0].length&&et.every(s=>s[p]===et[0][p]))p++;
+if(p>6)et=et.map(s=>s.slice(p).trim()||s)}
+const mx=Math.max(...d.map(x=>+x[1]))||1,W=640,H=150,paso=(W-20)/d.length,bw=Math.min(64,paso-16);
+return `<svg viewBox="0 0 ${W} ${H+40}" style="width:100%;max-width:${W}px;height:auto;margin:6px 0 18px">`+d.map((x,i)=>{
+const h=Math.max(2,Math.round(+x[1]*H/mx)),px=14+i*paso,py=H-h+14;
+return `<rect x="${px}" y="${py}" width="${bw}" height="${h}" fill="#183084" rx="2"/>`+
+`<text x="${px+bw/2}" y="${py-4}" text-anchor="middle" font-size="11" fill="#555">${esc(String(f(x[1])))}</text>`+
+`<text x="${px+bw/2}" y="${H+32}" text-anchor="middle" font-size="11" fill="#777"><title>${esc(String(x[0]))}</title>${esc(et[i].slice(0,16))}</text>`}).join("")+`</svg>`};
+const agrup=(arr,k,v)=>{const m=new Map();arr.forEach(x=>{const c=k(x)||"—";m.set(c,(m.get(c)||0)+(v?+v(x)||0:1))});return [...m]};
+function REPORTE(a){
+const uNom=id=>esc((S.users.find(u=>u.id==id)||{}).name||"—"),
+cNom=id=>esc((S.contacts.find(x=>x.id==id)||{}).name||"—"),
+tipo=k=>k?cl(k,k=="Video Llamada"?"Video":k):"—",
+vacio=t=>`<div class=emp>${t}</div>`;
+if(a=="actividades"){const ac=S.actions||[],hechas=ac.filter(x=>+x.done);
+return barras(agrup(ac,x=>x.kind))+`<p><b>${ac.length}</b> actividades · <b>${hechas.length}</b> completadas · <b>${ac.length-hechas.length}</b> pendientes</p>`+
+(ac.length?T(["Contacto","Tipo","Agendada","Estado","Asignado"],ac.map(x=>[`<a href="#prospect/${x.contact_id}">${cNom(x.contact_id)}</a>`,tipo(x.kind),fmt(x.scheduled),+x.done?`<b style="color:#3c763d">Completada</b>`:`<span style="color:#d9534f">Pendiente</span>`,uNom(x.assigned)]),0):vacio("Aún no hay actividades."))}
+if(a=="oportunidades"){const op=S.opps||[];
+return barras(agrup(op,o=>stg(o.stage)))+`<p><b>${op.length}</b> oportunidades · proyectado <b>${money(op.reduce((s,o)=>s+(+o.projection||0),0))}</b></p>`+
+(op.length?T(["Oportunidad","Cliente","Etapa","Resultado","Proyección","Asignado"],op.map(o=>[esc(o.name),`<a href="#prospect/${o.contact_id}">${cNom(o.contact_id)}</a>`,esc(o.stage),cl(stg(o.stage),sc(o.stage)),money(o.projection),uNom(o.assigned)]),0):vacio("Aún no hay oportunidades."))}
+if(a=="cartera"){const cs=S.contacts||[];
+return barras(agrup(cs,c=>(S.users.find(u=>u.id==c.assigned)||{}).name||"Sin asignar"))+
+`<p><b>${cs.length}</b> en cartera · <b>${cs.filter(c=>c.type=="client").length}</b> clientes · <b>${cs.filter(c=>c.type!="client").length}</b> prospectos</p>`+
+(cs.length?T(["Nombre","Tipo","Fuente","Teléfono","Creado","Asignado"],cs.map(c=>[`<a href="#prospect/${c.id}">${esc(c.name)}</a>`,c.type=="client"?"Cliente":"Prospecto",esc(c.source||"—"),esc(c.phone||c.cell||"—"),fmt(c.created),uNom(c.assigned)]),0):vacio("La cartera está vacía."))}
+if(a=="cotizaciones"){const qs=S.quotes||[];
+return barras(agrup(qs,q=>q.stage,q=>q.total),money)+`<p><b>${qs.length}</b> cotizaciones · total <b>${money(qs.reduce((s,q)=>s+(+q.total||0),0))}</b></p>`+
+(qs.length?T(["Folio","Título","Cliente","Etapa","Vistas","Total","Modificado"],qs.map(q=>[q.folio,esc(q.title),esc(q.contact_name||"—"),esc(q.stage),q.views||0,money(q.total),fmt(q.updated)]),0):vacio("Aún no hay cotizaciones."))}
+if(a=="productos"){const it=S.quote_items||[],imp=x=>(+x.price||0)*(+x.qty||0)*(1-(+x.discount||0)/100),
+res=[...new Map(it.map(x=>[x.name,null])).keys()].map(n=>{const g=it.filter(x=>x.name==n);
+return[n,g.length,g.reduce((s,x)=>s+(+x.qty||0),0),g.reduce((s,x)=>s+imp(x),0)]}).sort((a,b)=>b[3]-a[3]);
+return barras(res.map(r=>[r[0],r[3]]),money)+`<p><b>${res.length}</b> productos cotizados · importe <b>${money(res.reduce((s,r)=>s+r[3],0))}</b></p>`+
+(res.length?T(["Producto","Veces cotizado","Cantidad","Importe"],res.map(r=>[esc(r[0]),r[1],r[2],money(r[3])]),0):vacio("Ningún producto se ha cotizado todavía."))}
+if(a=="vendedores"){const us=(S.users||[]).filter(u=>u.active),
+fila=u=>{const ac=(S.actions||[]).filter(x=>x.assigned==u.id),h=ac.filter(x=>+x.done);
+return[esc(u.name),u.role=="admin"?"Administrador":"Vendedor",(S.contacts||[]).filter(c=>c.assigned==u.id).length,(S.opps||[]).filter(o=>o.assigned==u.id).length,ac.length,h.length,ac.length?Math.round(h.length*100/ac.length)+"%":"—"]},
+datos=us.map(fila);
+return barras(datos.map(r=>[r[0],r[5]]))+`<p><b>${us.length}</b> usuarios activos</p>`+
+T(["Usuario","Tipo","Cartera","Oportunidades","Actividades","Completadas","Eficacia"],datos,0)}
+if(a=="autofollows")return vacio("El CRM todavía no tiene autofollows. Cuando exista el módulo, este reporte se llena solo.");
+if(a=="mails"){const em=S.emails||[],ok=em.filter(x=>x.estado=="enviado");
+return barras(agrup(em,x=>x.estado||"—"))+`<p><b>${em.length}</b> correos · <b>${ok.length}</b> enviados · <b>${em.length-ok.length}</b> con error</p>`+
+(em.length?T(["Para","Asunto","Contacto","Estado","Enviado por","Fecha"],em.map(x=>[esc(x.para),esc(x.asunto),
+x.contact_id?`<a href="#prospect/${x.contact_id}">${cNom(x.contact_id)}</a>`:"—",
+x.estado=="enviado"?`<b style="color:#3c763d">Enviado</b>`:`<span style="color:#d9534f" title="${esc(x.error||"")}">Error</span>`,
+uNom(x.sent_by),fmt(x.created)]),0):vacio("Todavía no se ha enviado ningún correo."))}
+return vacio("Reporte no reconocido.")}
+let WK=0;
+const DOW=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"],
+wkIni=o=>{const t=new Date();t.setHours(0,0,0,0);t.setDate(t.getDate()-((t.getDay()+6)%7)+o*7);return t},
+wkGo=n=>{WK+=n;route()},wkHoy=()=>{WK=0;route()};
+function dash(){const EST=STATS(),ini=wkIni(WK),hoy=new Date().toDateString(),
+dias=[...Array(7)].map((_,i)=>{const x=new Date(ini);x.setDate(ini.getDate()+i);return x}),
+agenda=(S.actions||[]).filter(a=>a.scheduled),
+enCelda=(dia,h)=>agenda.filter(a=>{const x=new Date(a.scheduled);return !isNaN(x)&&x.toDateString()==dia.toDateString()&&x.getHours()==h});
+let g=`<div class=cal><div class=h><a href="javascript:wkGo(-1)" title="Semana anterior">←</a> <a href="javascript:wkGo(1)" title="Semana siguiente">→</a></div>${dias.map((x,i)=>`<div class="h${x.toDateString()==hoy?" y":""}">${DOW[i]}, ${x.getDate()}</div>`).join("")}`;
+for(let h=7;h<24;h++){g+=`<div class=t>${h}:00</div>`;for(let i=0;i<7;i++){const es=enCelda(dias[i],h);
+g+=`<div class="${dias[i].toDateString()==hoy?"y":""}">${es.map(a=>{const c=S.contacts.find(x=>x.id==a.contact_id)||{};return `<a href="#prospect/${a.contact_id}" title="${esc(a.description||"")}" style="display:block;line-height:1.3;margin:1px 0">${cl(a.kind,a.kind=="Video Llamada"?"Video":a.kind)} <small${a.done?' style="text-decoration:line-through;opacity:.6"':""}>${esc((c.name||"").slice(0,15))}</small></a>`}).join("")}</div>`}}
+g+="</div>";
+return`<div class=dash><div>${g}<p style="display:flex;justify-content:space-between;margin-top:22px"><span>${["Llamada","Cita","Email","Actividad","WhatsApp","Video Llamada:Video","Grupo"].map(x=>{const[a,b]=x.split(":");return cl(a,b)}).join(" ")}</span><b style="font-size:16px">${MES[ini.getMonth()].replace(/^./,c=>c.toUpperCase())}, ${ini.getFullYear()}${WK?` <a href="javascript:wkHoy()" style="font-weight:400;font-size:13px">(ir a hoy)</a>`:""}</b></p></div><div><div class=sel>Usuarios ▾<span>▦</span></div>
+<div class=st><div><a href="#today">Actividades hoy</a><span class=pl style="background:#3a87d0">${TODAY.length}</span></div><div><a href="#scheduled">Actividades agendadas</a><span class=pl style="background:#222">${FUT.length}</span></div><div><a href="#overdue">Actividades vencidas</a><span class=pl style="background:#d9534f">${ACT.length}</span></div></div>
+<p style="color:#777">Estadísticas de ${MES[(new Date().getMonth()+11)%12]} a ${MES[new Date().getMonth()]} ${new Date().getFullYear()}:</p><div class=st><div><a href="#eficacia">Eficacia</a><span class=pl style="background:${pctCol(EST.ef)}">${pctTxt(EST.ef)}</span></div><div><a href="#punt">Puntualidad</a><span class=pl style="background:${pctCol(EST.pu)}">${pctTxt(EST.pu)}</span></div><div>Proyectado<a href="#projects" style="color:#183084;font-weight:400">${money(S.opps.reduce((a,o)=>a+(+o.projection||0),0))}</a></div><div>Vendido<a href="#sold" style="color:#3c763d">${money(S.opps.filter(o=>stg(o.stage)=="Completado").reduce((a,o)=>a+(+o.projection||0),0))}</a></div><div>Cotizado<a href="#quoted" style="color:#183084;font-weight:400">${money(S.quotes.reduce((a,q)=>a+q.total,0))}</a></div><div>Aprobado<a href="#approved" style="color:#3c763d">${money(S.quotes.filter(q=>q.stage=="Aprobada").reduce((a,q)=>a+q.total,0))}</a></div></div>
+<p style="color:#777">Progreso de hoy:</p><div class=st><div>Actividades<span style="color:#183084;font-weight:400">${(()=>{const h=new Date().toDateString(),d=(S.actions||[]).filter(a=>{const x=new Date(a.scheduled);return a.scheduled&&!isNaN(x)&&x.toDateString()==h});return d.filter(a=>+a.done).length+" / "+d.length})()}</span></div></div></div></div>`}
+function view(id){const c=S.contacts.find(x=>x.id==id)||{},n=esc(c.name);const F=(a)=>a.map(x=>`<div><b>${x[0]}</b><span>${esc(x[1])}</span></div>`).join("");
+const os=S.opps.filter(o=>o.contact_id==c.id),ns=S.notes.filter(x=>x.contact_id==c.id).reverse();
+return[`<div class=hd><h1>● ${n} <small style="font-size:11px;color:#bbb;background:#eee;padding:2px 5px">ID-${c.id}</small></h1><div>${bt("Usuario Asignado: "+esc((S.users.find(u=>u.id==c.assigned)||{}).name||"")+" ▾")} ${bt("✎","javascript:edit("+c.id+")")} ${bt("Eliminar","javascript:delC("+c.id+")")}</div></div><div class=f2>${F([["Fuente",c.source],["Nombre(s)",c.first],["Apellidos",c.last],["Puesto",c.position],["Empresa",c.company],["Dirección",c.address],["C.P.",c.cp],["País",c.country]])}</div><div class=f2>${F([["Estado",c.state],["Ciudad",c.city],["Teléfono",c.phone],["Celular",c.cell],["Email",c.email],["Notas",c.notes]])}</div><div class=tb><a class=on>⌂ Oportunidades</a><a onclick="mod('Nueva oportunidad',null,null,${c.id})">+ Oportunidad</a><a href="#coted/nueva">+ Cotización</a><a href="#correo/${c.id}">✉ Enviar correo</a></div>`+T(["Nombre","Acciones","Proyectado","Etapa","Creado","Última Actualización"],os.map(o=>[esc(o.name),S.actions.filter(a=>a.opp_id==o.id).length,money(o.projection),stSel(o),fmt(o.created),fmt(o.updated)]),0)+`<h2>Archivos</h2><p><input type=file id=fl style="display:inline-block;width:auto" accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.txt,.csv,.zip,.dwg"> ${os.length?`<select id=flo style="display:inline-block;width:auto;max-width:260px"><option value="">— Sin oportunidad —</option>${os.map(o=>`<option value="${o.id}">${esc(o.name)}</option>`).join("")}</select> `:""}<span class="bt p" onclick="subirArchivo(${c.id})">Subir archivo</span> <small style="color:#777">Contratos y PDFs, hasta 4 MB</small></p>`
++(()=>{const fa=(S.files||[]).filter(f=>f.contact_id==c.id);
+return fa.length?T(["Archivo","Oportunidad","Tamaño","Subido por","Fecha",""],fa.map(f=>[
+`<a href="/api/files/${f.id}">${esc(f.name)}</a>`,
+esc((os.find(o=>o.id==f.opp_id)||{}).name||"—"),peso(f.size),
+esc((S.users.find(u=>u.id==f.uploaded_by)||{}).name||"—"),fmt(f.created),
+`<a href="javascript:borrarArchivo(${f.id})" style="color:#d9534f" title="Eliminar">✕</a>`]),0):`<p style="color:#777">Todavía no hay archivos para este contacto.</p>`})()
++`<h2>Notas de cliente</h2><textarea id=nt style="max-width:100%" placeholder="Escribe una nueva nota"></textarea><p><span class="bt p" onclick="addNote(${c.id})">Añadir nota</span></p>`+ns.map(x=>`<p><b>${esc(x.user_name)}</b> · ${fmt(x.created)}<br>${esc(x.text)}</p>`).join(""),n]}
+const peso=n=>{n=+n||0;return n<1024?n+" B":n<1048576?(n/1024).toFixed(0)+" KB":(n/1048576).toFixed(1)+" MB"};
+const subirArchivo=async cid=>{const el=$("#fl"),f=el&&el.files[0];
+if(!f)return alert("Elige un archivo primero.");
+if(f.size>4*1024*1024)return alert("El archivo pasa de 4 MB.");
+const fd=new FormData();fd.append("file",f);fd.append("contact_id",cid);
+const so=$("#flo");if(so&&so.value)fd.append("opp_id",so.value);
+try{const r=await fetch("/api/files",{method:"POST",body:fd});const j=await r.json().catch(()=>({}));
+if(!r.ok)throw j.error||r.status;await load();route()}catch(e){alert(e)}};
+const borrarArchivo=async id=>{if(!confirm("¿Eliminar este archivo? No se puede deshacer."))return;
+try{await api("/api/files/"+id,"DELETE");await load();route()}catch(e){alert(e)}};
+const delC=async id=>{if(confirm("¿Eliminar este registro?")){await api("/api/contacts/"+id,"DELETE");await load();location.hash="prospects"}};
+const fi=(l,n,v,t)=>`<label>${l}<input name=${n} ${t?"type="+t:""} value="${esc(v)}">${t=="password"?`<span class=ojo onclick="verClave(this)">ver</span>`:""}</label>`,fs=(l,n,o,v)=>`<label>${l}<select name=${n}>${o.map(x=>{const[k,t]=Array.isArray(x)?x:[x,x];return`<option value="${esc(k)}" ${k==v?"selected":""}>${esc(t)}</option>`}).join("")}</select></label>`,ft=(l,n,v)=>`<label>${l}<textarea name=${n}>${esc(v)}</textarea></label>`;
+// Dejar ver lo que uno escribió en una contraseña. Pega mas gente de la que
+// teclea, y un espacio pegado de mas no se ve hasta que falla el acceso.
+const verClave=b=>{const i=b.previousElementSibling;const v=i.type=="password";i.type=v?"text":"password";b.textContent=v?"ocultar":"ver"};
+function mod(t,body,eid,cid){const us=S.users.map(u=>[u.id,u.name]),cs=S.contacts.map(c=>[c.id,c.name]),nl=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16);let f=body,k="";
+if(!f){const e=t=="Editar"?S.contacts.find(x=>x.id==eid)||{}:{},p=/producto/.test(t)&&eid?S.products.find(x=>x.id==eid):{};
+if(/Prospecto|Cliente|Editar$/.test(t)){k="contact";f=fs("Asignado","assigned",us,e.assigned)+fi("Empresa","company",e.company)+fi("* Nombre","first",e.first)+fi("Apellidos","last",e.last)+fi("Email","email",e.email)+fi("Teléfono","phone",e.phone)+fi("Celular","cell",e.cell)+fi("Puesto","position",e.position)+fi("Dirección","address",e.address)+fi("C.P.","cp",e.cp)+fi("Estado","state",e.state)+fi("Ciudad","city",e.city)+fs("Fuente","source",["",...S.sources.map(s=>s.name)],e.source)+fs("Grupo","group_id",[["",""],...GP().map(g=>[g.id,g.name])],e.group_id)+ft("Notas","notes",e.notes)+exForm(/Cliente/.test(t)?"client":(e.type||"prospect"),e)}
+else if(/oportunidad/i.test(t)){k="opp";f=fs("* Cliente o prospecto","contact_id",cs,cid)+fi("* Nombre","name","Oportunidad Rápida")+fs("Tipo de oportunidad","opp_kind",OT().length?OT().map(o=>o.name):["Venta"])+fi("Proyección","projection","0")+fs("Asignar a","assigned",us)+fs("Agendar","kind",KINDS)+fi("Fecha y hora","when",nl,"datetime-local")+fs("Etapa de Venta","stage",ST.map(s=>s[0]))+ft("* Descripción","description","")+exForm("opp",{})}
+else if(t=="Crear cotización"){k="quote";f=fs("* Cliente o prospecto","contact_id",cs,cid)+fi("Título","title")+fs("Producto","product_id",S.products.map(x=>[x.id,x.name+" — "+money(x.price)]))+fi("Cantidad","qty","1","number")+fi("Descuento %","discount","0","number")+fi("Impuesto %","tax","16","number")}
+else if(/producto/.test(t)){k="product";f=fi("SKU","sku",p.sku)+fi("* Producto","name",p.name)+fi("Línea de producto","line",p.line)+fi("Precio","price",p.price||0,"number")+fi("Existencia","stock",p.stock||0,"number")+ft("Descripción","description",p.description)}
+else if(/plantilla de correo/i.test(t)){k="mail_templates";const p=eid?(S.mail_templates||[]).find(x=>x.id==eid)||{}:{};f=fi("* Nombre","name",p.name)+fi("* Asunto","subject",p.subject)+ft("* Mensaje","body",p.body)+`<p style="color:#777;font-size:12px">Puedes usar {{nombre}}, {{empresa}}, {{folio}}, {{total}} y {{yo}}: se reemplazan al elegir la plantilla.</p>`}
+else if(/usuario/.test(t)){k="user";const u=eid?S.users.find(x=>x.id==eid)||{}:{};f=fi("* Nombre","name",u.name)+fi("* Correo","email",u.email,"email")+fi(eid?"Nueva contraseña (opcional)":"* Contraseña (8+)","password","","password")+fs("Rol","role",["vendedor","admin"],u.role)+(eid?fs("Activo","active",[[1,"Sí"],[0,"No"]],u.active):"")}
+else if(/meta/.test(t)){k="goal";f=fi("* Nombre","name")+fi("Inicio","start","","date")+fi("Fin","end","","date")+fi("Meta ($)","target","0","number")}
+else if(t=="Filtros"){k="filter";f=fs("Usuario asignado","fa",[["","–"],...us],F.a)+fs("Fuente","fs",["",...S.sources.map(s=>s.name)],F.s)}
+else if(t=="Reasignar"){k="reassign";f=fs("De","from",us)+fs("A","to",us)+"<p style='color:#777'>Pasa los prospectos, clientes, oportunidades y acciones pendientes del primer usuario al segundo.</p>"}
+f=`<div class=fm>${f}</div>`}
+const m=document.createElement("div");m.className="mo";m.innerHTML=`<div><h3>${t}</h3><div class=bo>${f}</div><div class=ft><span class=bt id=x>Cancelar</span> <span class="bt p" id=ok>Guardar</span></div></div>`;document.body.appendChild(m);m.onclick=e=>{if(e.target==m||e.target.id=="x")m.remove()};
+m.querySelector("#ok").onclick=async()=>{const o={};m.querySelectorAll("[name]").forEach(e=>o[e.name]=e.value);try{
+if(k=="filter"){F={a:o.fa,s:o.fs};m.remove();route();return}
+if(k=="reassign")await api("/api/reassign","POST",o);else if(k=="contact"){exJuntar(o);o.type=/Cliente/.test(t)?"client":t=="Editar"?(S.contacts.find(x=>x.id==eid)||{}).type:"prospect";t=="Editar"?await api("/api/contacts/"+eid,"PUT",o):await api("/api/contacts","POST",o)}
+else if(k=="opp"){exJuntar(o);const w=o.when,ak=o.kind;delete o.when;o.kind=o.opp_kind||"Venta";delete o.opp_kind;o.contact_id=+o.contact_id;o.projection=+o.projection||0;const r=await api("/api/opps","POST",o);if(w)await api("/api/actions","POST",{opp_id:r.id,contact_id:o.contact_id,kind:ak,scheduled:w+":00",description:o.description,assigned:o.assigned})}
+else if(k=="quote")await api("/api/quotes","POST",{contact_id:+o.contact_id,title:o.title,tax:+o.tax,items:[{product_id:+o.product_id,qty:+o.qty,discount:+o.discount}]});
+else if(k=="product")eid?await api("/api/products/"+eid,"PUT",o):await api("/api/products","POST",o);
+else if(k=="mail_templates")eid?await api("/api/mail_templates/"+eid,"PUT",o):await api("/api/mail_templates","POST",o);else if(k=="user")eid?await api("/api/users/"+eid,"PUT",o):await api("/api/users","POST",o);else if(k=="goal")await api("/api/goals","POST",o);
+await load();m.remove();route()}catch(e){alert(e)}}}
+// --- Campañas, worklists, autofollows y catálogos ---------------------------
+// Las worklists guardan su filtro como JSON y se evalúan aquí, en el navegador,
+// que ya tiene todos los contactos que el usuario puede ver. Así el filtro vive
+// en un solo lugar y el servidor nunca lo vuelve a interpretar.
+const GP=()=>S.groups||[],OT=()=>S.opp_types||[],FD=()=>S.fields||[],QT=()=>S.quote_templates||[],
+WLS=()=>S.worklists||[],CPS=()=>S.campaigns||[],AFS=()=>S.autofollows||[],MOS=()=>S.mailouts||[];
+const nuevo=async(t,d)=>{try{await api("/api/"+t,"POST",d);await refresh()}catch(e){alert(e)}};
+const upd=async(t,id,d)=>{try{await api("/api/"+t+"/"+id,"PUT",d);await refresh()}catch(e){alert(e)}};
+const v=i=>{const e=$("#"+i);return e?e.value.trim():""};
+const opts=(a,s)=>a.map(x=>{const[k,t]=Array.isArray(x)?x:[x,x];return `<option value="${esc(k)}" ${String(k)==String(s)?"selected":""}>${esc(t)}</option>`}).join("");
+const campo=(l,id,t,val)=>`<label>${l}<input id=${id} type="${t||"text"}" value="${esc(val==null?"":val)}"></label>`;
+const combo=(l,id,o,s)=>`<label>${l}<select id=${id}>${opts(o,s)}</select></label>`;
+
+const wlFiltro=w=>{let f={};try{f=JSON.parse(w.filtro||"{}")}catch(e){}
+return (S.contacts||[]).filter(c=>{
+if(f.tipo&&f.tipo!="todos"&&(c.type||"prospect")!=f.tipo)return false;
+if(f.grupo&&String(c.group_id||"")!=String(f.grupo))return false;
+if(f.fuente&&(c.source||"")!=f.fuente)return false;
+if(f.ciudad&&!String(c.city||"").toLowerCase().includes(f.ciudad.toLowerCase()))return false;
+if(f.correo=="1"&&!/@/.test(c.email||""))return false;
+const n=(S.opps||[]).filter(o=>o.contact_id==c.id).length;
+if(f.opps=="con"&&!n)return false;
+if(f.opps=="sin"&&n)return false;
+return true})};
+const exVal=e=>{try{return JSON.parse(e.extra||"{}")}catch(x){return {}}};
+const exForm=(ent,e)=>FD().filter(f=>f.entity==ent&&+f.visible).map(f=>{const vv=exVal(e),n="x_"+f.id,val=vv[f.name]==null?"":vv[f.name];
+if(f.kind=="Lista")return fs(f.name+(+f.required?" *":""),n,["",...(f.options||"").split(String.fromCharCode(10)).filter(Boolean)],val);
+if(f.kind=="S\u00ed o No")return fs(f.name+(+f.required?" *":""),n,["","S\u00ed","No"],val);
+return fi(f.name+(+f.required?" *":""),n,val,f.kind=="N\u00famero"?"number":f.kind=="Fecha"?"date":"")}).join("");
+// Los campos personalizados viajan en una sola columna JSON, para no andar
+// agregando columnas a la tabla cada vez que alguien invente un dato nuevo.
+const exJuntar=o=>{const ex={};Object.keys(o).filter(k=>k.indexOf("x_")==0).forEach(k=>{
+const f=FD().find(x=>x.id==+k.slice(2));if(f){if(String(o[k]).trim()!="")ex[f.name]=o[k];
+else if(+f.required)throw "Falta llenar “"+f.name+"”.";delete o[k]}});o.extra=JSON.stringify(ex);return o};
+const qtSet=async(id,t)=>{try{await api("/api/quotes/"+id,"PUT",{template_id:t?+t:null});await load();route()}catch(e){alert(e)}};
+// El servidor dice en que entorno corre; si no lo dice, se asume produccion
+// para no poner el aviso donde no va.
+const PRUEBAS=()=>!!(ME&&ME.entorno&&!/^produc/.test(ME.entorno));
+const wlNom=id=>(WLS().find(w=>w.id==id)||{}).name||"—";
+
+// --- Catálogos de configuración ---
+const PANT_GRUPOS=()=>["Grupos",T(["Nombre","Descripción","Clientes","Prospectos",""],GP().map(g=>[
+`<input value="${esc(g.name)}" onchange="upd('groups',${g.id},{name:this.value})">`,
+`<input value="${esc(g.description||"")}" onchange="upd('groups',${g.id},{description:this.value})">`,
+(S.contacts||[]).filter(c=>c.group_id==g.id&&c.type=="client").length,
+(S.contacts||[]).filter(c=>c.group_id==g.id&&c.type!="client").length,
+`<a href="javascript:cfgDel('groups',${g.id})" style="color:#d9534f">✕</a>`]),0)
++`<p class=m>Los grupos se asignan en la ficha del prospecto o cliente.</p>`,
+bt("+ Nuevo Grupo","javascript:nuevo('groups',{name:'Nuevo grupo'})")];
+
+const PANT_TIPOS=()=>["Tipos de Oportunidades",T(["Nombre","Descripción","En uso",""],OT().map(o=>[
+`<input value="${esc(o.name)}" onchange="upd('opp_types',${o.id},{name:this.value})">`,
+`<input value="${esc(o.description||"")}" onchange="upd('opp_types',${o.id},{description:this.value})">`,
+(S.opps||[]).filter(x=>x.kind==o.name).length,
+`<a href="javascript:cfgDel('opp_types',${o.id})" style="color:#d9534f">✕</a>`]),0),
+bt("+ Nuevo tipo","javascript:nuevo('opp_types',{name:'Nuevo tipo'})")];
+
+const TIPOCAMPO=["Texto","Número","Fecha","Lista","Sí o No"];
+const CAMPOS=(ent,tit)=>[tit,T(["Nombre","Tipo de datos","Opciones (separadas por ;)","Requerido","Visible",""],
+FD().filter(f=>f.entity==ent).map(f=>[
+`<input value="${esc(f.name)}" onchange="upd('fields',${f.id},{name:this.value})">`,
+`<select onchange="upd('fields',${f.id},{kind:this.value})">${opts(TIPOCAMPO,f.kind)}</select>`,
+`<input value="${esc((f.options||"").split("\n").join("; "))}" onchange="upd('fields',${f.id},{options:this.value.split(';').map(s=>s.trim()).filter(Boolean).join(String.fromCharCode(10))})">`,
+`<input type=checkbox ${+f.required?"checked":""} onchange="upd('fields',${f.id},{required:this.checked?1:0})">`,
+`<input type=checkbox ${+f.visible?"checked":""} onchange="upd('fields',${f.id},{visible:this.checked?1:0})">`,
+`<a href="javascript:cfgDel('fields',${f.id})" style="color:#d9534f">✕</a>`]),0)
++`<p class=m>Los campos visibles aparecen en el formulario y se guardan con el registro.</p>`,
+bt("+ Nuevo campo","javascript:nuevo('fields',{entity:'"+ent+"',name:'Nuevo campo',kind:'Texto',visible:1})")];
+
+const PANT_PLANT=()=>["Plantillas de Cotización",T(["Nombre","Encabezado","Pie de página","Visible",""],QT().map(q=>[
+`<input value="${esc(q.name)}" onchange="upd('quote_templates',${q.id},{name:this.value})">`,
+`<input value="${esc(q.header||"")}" onchange="upd('quote_templates',${q.id},{header:this.value})">`,
+`<input value="${esc(q.footer||"")}" onchange="upd('quote_templates',${q.id},{footer:this.value})">`,
+`<input type=checkbox ${+q.visible?"checked":""} onchange="upd('quote_templates',${q.id},{visible:this.checked?1:0})">`,
+`<a href="javascript:cfgDel('quote_templates',${q.id})" style="color:#d9534f">✕</a>`]),0)
++`<p class=m>La hoja de cotización usa el membrete de ROCAL; la plantilla cambia el texto del encabezado y del pie.</p>`,
+bt("+ Nueva Plantilla","javascript:nuevo('quote_templates',{name:'Nueva plantilla',visible:1})")];
+
+// --- Worklists ---
+const PANT_WL=()=>[H("Worklists",bt("+ Nueva Worklist","#worklist_add"),
+T(["Nombre","Total seleccionado","Creado","Modificado","Acciones"],WLS().map(w=>[
+`<a href="#worklist/${w.id}">${esc(w.name)}</a>`,wlFiltro(w).length,fmt(w.created),fmt(w.updated),
+`<a class=bt href="#worklist/${w.id}">Ver</a> <a class=bt href="javascript:cfgDel('worklists',${w.id})">Borrar</a>`]))
++(WLS().length?"":`<div class=emp>Una worklist es una lista de clientes filtrada, y es lo que alimenta a las campañas y al email marketing.</div>`)),"Worklists"];
+
+const WL_ADD=()=>[H("Nueva Worklist","",`<div class="fm n">
+${campo("* Nombre","wn","text","")}
+${combo("Tipo de cliente","wt",[["todos","Todos"],["prospect","Prospectos"],["client","Clientes"]])}
+${combo("Oportunidades","wo",[["","Sin importar"],["con","Con oportunidades"],["sin","Sin oportunidades"]])}
+${combo("Grupo","wg",[["","Todos"],...GP().map(g=>[g.id,g.name])])}
+${combo("Fuente","wf",[["","Todas"],...(S.sources||[]).map(s=>[s.name,s.name])])}
+${campo("Ciudad contiene","wc","text","")}
+${combo("Correo","wm",[["","Sin importar"],["1","Sólo con correo"]])}
+<p id=wcnt class=m></p>
+<p>${bt("Guardar","javascript:wlSave()","p")} ${bt("Cancelar","#worklists")} ${bt("Probar filtro","javascript:wlProbar()")}</p></div>`),"Worklists|#worklists|Nueva Worklist"];
+
+const wlLeer=()=>({tipo:v("wt"),opps:v("wo"),grupo:v("wg"),fuente:v("wf"),ciudad:v("wc"),correo:v("wm")});
+const wlProbar=()=>{const n=wlFiltro({filtro:JSON.stringify(wlLeer())}).length;
+$("#wcnt").textContent=n+" contacto"+(n==1?"":"s")+" cumplen este filtro."};
+const wlSave=async()=>{if(!v("wn"))return alert("Ponle nombre a la worklist");
+await nuevo("worklists",{name:v("wn"),filtro:JSON.stringify(wlLeer())});location.hash="worklists"};
+
+const WL_VER=id=>{const w=WLS().find(x=>x.id==id);if(!w)return[H("Worklist","","<div class=emp>No existe.</div>"),"Worklists"];
+const cs=wlFiltro(w);
+return[H(esc(w.name),bt("Regresar","#worklists"),
+`<p class=m>${cs.length} contacto${cs.length==1?"":"s"} seleccionado${cs.length==1?"":"s"}.</p>`
++T(["Nombre","Email","Teléfono","Ciudad","Fuente"],cs.map(c=>[
+`<a href="#prospect/${c.id}">${esc(c.company||((c.first||"")+" "+(c.last||"")).trim())}</a>`,
+esc(c.email),esc(c.phone||c.cell),esc(c.city),esc(c.source)]))),"Worklists"]};
+
+// --- Campañas de venta ---
+const cpAvance=id=>{const a=(S.actions||[]).filter(x=>x.campaign_id==id);
+return[a.length,a.filter(x=>+x.done).length]};
+const PANT_CAMPANAS=()=>[H("Campañas de Venta",bt("+ Nueva Campaña","#campaign_add"),
+T(["Nombre","Worklist","Actividades","Hechas","Inicio","Estado","Acciones"],CPS().map(c=>{const[t,h]=cpAvance(c.id);
+return[esc(c.name),esc(wlNom(c.worklist_id)),t,h+(t?` (${Math.round(h*100/t)}%)`:""),fmt(c.start),esc(c.status),
+(t?"":`<a class=bt href="javascript:cpRun(${c.id})">Ejecutar</a> `)+`<a class=bt href="javascript:cfgDel('campaigns',${c.id})">Borrar</a>`]}))
++(CPS().length?"":`<div class=emp>Una campaña agenda una actividad por cada contacto de una worklist, repartidas entre dos fechas.</div>`)),"Campañas"];
+
+const CAMP_ADD=()=>{const hoy=new Date().toISOString().slice(0,10);
+return[H("Nueva Campaña","",`<div class="fm n">
+${campo("* Nombre","cn","text","")}
+${combo("* Worklist","cw",WLS().map(w=>[w.id,w.name+" ("+wlFiltro(w).length+")"]))}
+${combo("Tipo de oportunidad","ck",OT().length?OT().map(o=>[o.name,o.name]):[["Venta","Venta"]])}
+${combo("Tipo de acción","ca",KINDS)}
+<label>* Descripción de la acción<textarea id=cd></textarea></label>
+${combo("Asignar a","cu",(S.users||[]).map(u=>[u.id,u.name]))}
+${campo("Inicio","ci","date",hoy)}
+${campo("Fin","cf","date",hoy)}
+<p>${bt("Guardar y ejecutar","javascript:cpSave(1)","p")} ${bt("Sólo guardar","javascript:cpSave(0)")} ${bt("Cancelar","#campaigns")}</p>
+<p class=m>Al ejecutar se crea una actividad por contacto, repartida entre el inicio y el fin.</p></div>`),"Campañas|#campaigns|Nueva Campaña"]};
+
+const cpSave=async ejecutar=>{if(!v("cn"))return alert("Ponle nombre a la campaña");
+if(!v("cw"))return alert("Primero crea una worklist");
+try{const r=await api("/api/campaigns","POST",{name:v("cn"),worklist_id:+v("cw"),kind:v("ck"),
+action_kind:v("ca"),description:v("cd"),assigned:+v("cu")||null,start:v("ci"),end:v("cf"),status:"Borrador"});
+await load();if(ejecutar)await cpRun(r.id);else{location.hash="campaigns";route()}}catch(e){alert(e)}};
+
+const cpRun=async id=>{const c=CPS().find(x=>x.id==id);if(!c)return;
+const w=WLS().find(x=>x.id==c.worklist_id);if(!w)return alert("Esa campaña no tiene worklist");
+const ids=wlFiltro(w).map(x=>x.id);
+if(!ids.length)return alert("La worklist no trae ningún contacto");
+if(!confirm("Se van a agendar "+ids.length+" actividades. ¿Continuar?"))return;
+try{const r=await api("/api/campaigns/"+id+"/run","POST",{contact_ids:ids});
+await load();location.hash="campaigns";route();alert("Listo: "+r.creadas+" actividades agendadas.")}catch(e){alert(e)}};
+
+// --- Email marketing ---
+const moAvance=id=>(S.emails||[]).filter(e=>e.mailout_id==id);
+const PANT_EMAIL=()=>[H("Email Marketing",bt("+ Nuevo envío","#mailout_add"),
+T(["Nombre","Plantilla","Worklist","Enviados","Fallidos","Estado","Acciones"],MOS().map(m=>{const e=moAvance(m.id);
+return[esc(m.name),esc(((S.mail_templates||[]).find(t=>t.id==m.template_id)||{}).name||"—"),esc(wlNom(m.worklist_id)),
+e.filter(x=>x.estado=="enviado").length,e.filter(x=>x.estado=="error").length,esc(m.estado),
+`<a class=bt href="javascript:emSend(${m.id})">Enviar</a> <a class=bt href="javascript:cfgDel('mailouts',${m.id})">Borrar</a>`]}))
++(MAILOK&&MAILOK.listo?"":`<div class=al>El correo no está configurado en el servidor: los envíos van a fallar.</div>`)),"Email Marketing"];
+
+const EM_ADD=()=>[H("Nuevo envío","",`<div class="fm n">
+${campo("* Nombre","mn","text","")}
+${combo("* Plantilla de correo","mt",(S.mail_templates||[]).map(t=>[t.id,t.name]))}
+${combo("* Worklist","mw",WLS().map(w=>[w.id,w.name+" ("+wlFiltro(w).filter(c=>/@/.test(c.email||"")).length+" con correo)"]))}
+<p>${bt("Guardar","javascript:emSave()","p")} ${bt("Cancelar","#email_marketing")}</p>
+<p class=m>Se manda en lotes de 25. Un contacto no recibe dos veces el mismo envío.</p></div>`),"Email Marketing|#email_marketing|Nuevo envío"];
+
+const emSave=async()=>{if(!v("mn"))return alert("Ponle nombre al envío");
+if(!v("mt"))return alert("Primero crea una plantilla de correo");
+if(!v("mw"))return alert("Primero crea una worklist");
+await nuevo("mailouts",{name:v("mn"),template_id:+v("mt"),worklist_id:+v("mw"),estado:"Borrador"});
+location.hash="email_marketing"};
+
+const emSend=async id=>{const m=MOS().find(x=>x.id==id);if(!m)return;
+const w=WLS().find(x=>x.id==m.worklist_id);if(!w)return alert("Ese envío no tiene worklist");
+const cs=wlFiltro(w).filter(c=>/@/.test(c.email||"")),ids=cs.map(c=>c.id);
+if(!ids.length)return alert("Ningún contacto de esa worklist tiene correo");
+if(!confirm("Se va a enviar a "+ids.length+" contacto(s). ¿Continuar?"))return;
+let env=0,fal=0;
+try{for(let i=0;i<40;i++){const r=await api("/api/mailouts/"+id+"/send","POST",{contact_ids:ids});
+env+=r.enviados;fal+=r.fallidos;if(!r.quedan)break}
+await load();route();alert("Enviados: "+env+(fal?"  ·  fallidos: "+fal:""))}catch(e){await load();route();alert(e)}};
+
+// --- Autofollows y follow ups ---
+const EVENTOS=[["prospecto_nuevo","Al crear un prospecto"],["cliente_nuevo","Al crear un cliente"],
+["oportunidad_nueva","Al crear una oportunidad"],["cambio_etapa","Al cambiar de etapa"]];
+const evNom=e=>(EVENTOS.find(x=>x[0]==e)||[0,e])[1];
+const PANT_AUTO=()=>[H("Autofollows",bt("+ Nuevo Autofollow","#autofollow_add"),
+T(["Nombre","Cuándo","Días después","Acción","Activo","Generadas",""],AFS().map(a=>[
+esc(a.name),esc(evNom(a.evento)),a.dias,esc(a.action_kind),
+`<input type=checkbox ${+a.active?"checked":""} onchange="upd('autofollows',${a.id},{active:this.checked?1:0})">`,
+(S.actions||[]).filter(x=>x.autofollow_id==a.id).length,
+`<a href="javascript:cfgDel('autofollows',${a.id})" style="color:#d9534f">✕</a>`]))
++(AFS().length?"":`<div class=emp>Un autofollow agenda solo la actividad de seguimiento cuando pasa algo: se crea un prospecto, se mueve una etapa.</div>`)),"Autofollows"];
+
+const AUTO_ADD=()=>[H("Nuevo Autofollow","",`<div class="fm n">
+${campo("* Nombre","an","text","")}
+${combo("* Cuándo se dispara","ae",EVENTOS)}
+${campo("Días después","ad","number",1)}
+${combo("Tipo de acción","ak",KINDS)}
+<label>Descripción<textarea id=ax></textarea></label>
+<p>${bt("Guardar","javascript:afSave()","p")} ${bt("Cancelar","#autofollows")}</p>
+<p class=m>Se aplica de aquí en adelante: no agenda nada para lo que ya existe.</p></div>`),"Autofollows|#autofollows|Nuevo"];
+
+const afSave=async()=>{if(!v("an"))return alert("Ponle nombre al autofollow");
+await nuevo("autofollows",{name:v("an"),evento:v("ae"),dias:+v("ad")||0,action_kind:v("ak"),
+description:v("ax"),active:1});location.hash="autofollows"};
+
+const PANT_FOLLOW=()=>{const gen=(S.actions||[]).filter(a=>a.autofollow_id||a.campaign_id);
+const pend=gen.filter(a=>!+a.done);
+const nm2=a=>{const c=(S.contacts||[]).find(x=>x.id==a.contact_id)||{};return esc(c.company||((c.first||"")+" "+(c.last||"")).trim())||"—"};
+const origen=a=>a.autofollow_id?"Autofollow: "+esc(((AFS().find(x=>x.id==a.autofollow_id)||{}).name)||"—")
+:"Campaña: "+esc(((CPS().find(x=>x.id==a.campaign_id)||{}).name)||"—");
+return[H("Follow-Ups","",
+`<p class=m>Actividades que se agendaron solas, por un autofollow o por una campaña. Pendientes: ${pend.length} de ${gen.length}.</p>`
++T(["Contacto","Origen","Tipo","Agendada","Estado",""],gen.map(a=>[
+`<a href="#prospect/${a.contact_id}">${nm2(a)}</a>`,origen(a),cl(a.kind,a.kind=="Video Llamada"?"Video":a.kind),
+fmt(a.scheduled),+a.done?`<b style="color:#3c763d">Hecha</b>`:"Pendiente",
++a.done?"":`<a class=bt href="javascript:done(${a.id})">Marcar hecha</a>`]))
++(gen.length?"":`<div class=emp>Todavía no hay actividades generadas automáticamente.</div>`)),"Follow Ups"]};
+
+function page(r,a){const own=(t,b,x)=>[H(t,x,b)];
+const R={
+dashboard:()=>[dash(),"Dashboard"],
+prospects:()=>[`<div class=hd><h1>Prospectos ${bt("+ Agregar Prospecto","javascript:mod('Nuevo Prospecto')")}</h1><div>${sbar()}</div></div>`+T(["Nombre","Email","Teléfono","Oportunidades","Seguimiento","Actualizado","Creado","Grupos","Acciones"],ftl(D.p,6).map(p=>[`<a href="#prospect/${p[6]}">${p[0]}</a>`,esc((S.contacts.find(c=>c.id==p[6])||{}).email),p[1],p[2],p[3],p[4],p[5],esc((GP().find(g=>g.id==(S.contacts.find(c=>c.id==p[6])||{}).group_id)||{}).name||""),VER(p[6])])),"Prospectos"],
+clients:()=>[`<div class=hd><h1>Clientes ${bt("+ Agregar Cliente","javascript:mod('Nuevo Cliente')")}</h1><div>${sbar()}</div></div>`+T(["Nombre","Email","Teléfono","Oportunidades","Seguimiento","Actualizado","Creado","Acciones"],ftl(D.c,5).map(c=>[`<a href="#prospect/${c[5]}">${c[0]}</a>`,c[1],c[2],S.opps.filter(o=>o.contact_id==c[5]).length,S.actions.filter(a=>a.contact_id==c[5]&&!a.done).length,c[3],c[4],VER(c[5])])),"Clientes"],
+projects:()=>[H("Oportunidades",bt("Filtros","javascript:mod('Filtros')")+bt("Reasignar","javascript:mod('Reasignar')")+bt("Actualizar","javascript:refresh()"),opTable(S.opps)),"Oportunidades"],
+sold:()=>[H("Oportunidades",bt("Filtros","javascript:mod('Filtros')")+bt("Reasignar","javascript:mod('Reasignar')")+bt("Actualizar","javascript:refresh()"),opTable(S.opps.filter(o=>stg(o.stage)=="Completado"))),"Oportunidades"],
+overdue:()=>[H(`Actividades vencidas <span class=cnt style="background:#d9534f">${ACT.length}</span>`,bt("Filtros")+bt("Reasignar","javascript:mod('Reasignar')"),T(ACH,ACT.map(actRow))),"Actividades vencidas"],
+today:()=>[H(`Actividades hoy <span class=cnt>${TODAY.length}</span>`,bt("Filtros")+bt("Reasignar","javascript:mod('Reasignar')"),T(ACH,TODAY.map(actRow))),"Actividades hoy"],
+scheduled:()=>[H(`Actividades agendadas <span class=cnt style="background:#222">${FUT.length}</span>`,bt("Filtros")+bt("Reasignar","javascript:mod('Reasignar')"),T(ACH,FUT.map(actRow))),"Actividades agendadas"],
+quoted:()=>[H(`Cotizado <span class=cnt>${S.quotes.length}</span>`,"",T(["Folio","Título","Usuario Asignado","Cliente","Etapa","Moneda","Vistas","Modificado","Total","Documento"],S.quotes.map(q=>[q.folio,esc(q.title),esc((ME||{}).name),esc(q.contact_name),qSel(q),q.currency,q.views,fmt(q.updated),money(q.total),`<a class=bt href="#cot/${q.id}">Ver hoja</a> <a class=bt href="#coted/${q.id}">Editar</a> <a class=bt style="color:#d9534f" href="javascript:qlBorrar(${q.id})">Eliminar</a>`]))),"Cotizado"],
+approved:()=>[H(`Cotizado aprobado <span class=cnt>${S.quotes.filter(q=>q.stage=="Aprobada").length}</span>`,"",T(["Folio","Título","Usuario Asignado","Cliente","Etapa","Moneda","Vistas","Modificado","Total","Documento"],S.quotes.filter(q=>q.stage=="Aprobada").map(q=>[q.folio,esc(q.title),esc((ME||{}).name),esc(q.contact_name),qSel(q),q.currency,q.views,fmt(q.updated),money(q.total),`<a class=bt href="#cot/${q.id}">Ver hoja</a> <a class=bt href="#coted/${q.id}">Editar</a> <a class=bt style="color:#d9534f" href="javascript:qlBorrar(${q.id})">Eliminar</a>`]))),"Cotizado aprobado"],
+eficacia:()=>{const e=STATS(),nm=a=>esc((S.contacts.find(x=>x.id==a.contact_id)||{}).name||"");
+return[H(`Eficacia: ${pctTxt(e.ef)}`,"",`<p style="color:#777">Se completaron <b>${e.hechas.length}</b> de <b>${e.ac.length}</b> actividades agendadas del periodo.</p>`+(e.ac.length?T(["Contacto","Tipo","Agendada","Estado"],e.ac.map(a=>[`<a href="#prospect/${a.contact_id}">${nm(a)}</a>`,cl(a.kind,a.kind=="Video Llamada"?"Video":a.kind),fmt(a.scheduled),+a.done?`<b style="color:#3c763d">Completada</b>`:`<span style="color:#d9534f">Pendiente</span>`]),0):`<div class=emp>No hay actividades agendadas en el periodo.</div>`)+`<p><a href="#dashboard">Regresar</a></p>`),"Eficacia"]},
+punt:()=>{const e=STATS(),nm=a=>esc((S.contacts.find(x=>x.id==a.contact_id)||{}).name||""),
+tiempo=new Set(e.aTiempo.map(a=>a.id));
+return[H(`Puntualidad: ${pctTxt(e.pu)}`,"",`<p style="color:#777">De las <b>${e.hechas.length}</b> actividades completadas, <b>${e.aTiempo.length}</b> se cerraron en o antes de su fecha.</p>`+(e.hechas.length?T(["Contacto","Tipo","Agendada","Cerrada","Resultado"],e.hechas.map(a=>[`<a href="#prospect/${a.contact_id}">${nm(a)}</a>`,cl(a.kind,a.kind=="Video Llamada"?"Video":a.kind),fmt(a.scheduled),fmt(a.updated),tiempo.has(a.id)?`<b style="color:#3c763d">A tiempo</b>`:`<span style="color:#d9534f">Tarde</span>`]),0):`<div class=emp>Aún no hay actividades completadas en el periodo.</div>`)+`<p><a href="#dashboard">Regresar</a></p>`),"Puntualidad"]},
+campaigns:()=>PANT_CAMPANAS(),
+campaign_add:()=>CAMP_ADD(),
+email_marketing:()=>PANT_EMAIL(),
+autofollows:()=>PANT_AUTO(),
+follow_ups:()=>PANT_FOLLOW(),
+worklists:()=>PANT_WL(),
+worklist_add:()=>WL_ADD(),
+mailout_add:()=>EM_ADD(),
+autofollow_add:()=>AUTO_ADD(),
+mail_templates:()=>[H("Plantillas de Correo",bt("+ Nueva plantilla","javascript:mod('Nueva plantilla de correo')"),(S.mail_templates||[]).length?T(["Nombre","Asunto","Acciones"],(S.mail_templates||[]).map(x=>[esc(x.name),esc(x.subject),`<a class=bt href="javascript:mod('Editar plantilla de correo',null,${x.id})">Editar</a> <a class=bt style="color:#d9534f" href="javascript:cfgDel('mail_templates',${x.id})">Eliminar</a>`])):`<div class=emp>Todavía no hay plantillas. Sirven para no escribir el mismo correo cada vez.</div>`),"Plantillas de Correo"],
+notifications:()=>[`<h1>Notificaciones</h1><div class=dash style="grid-template-columns:1fr 280px"><div><p><a>● ${esc((ME||{}).name)}</a></p>${S.log.map(l=>esc(l.text)).map(x=>`<p style="padding:5px 30px;margin:0">${x}</p>`).join("")}<p>${bt("Buscar más")}</p></div><div>${["Todos los usuarios","Todas las etapas de venta","Todos los clientes","Todos los tipos de notificaciones","Todas las fuentes"].map(x=>`<p>${bt("Filtrar por: "+x+" ▾")}</p>`).join("")}</div></div>`,"Notificaciones"],
+goals:()=>[H("Metas",bt("+ Nueva Meta","javascript:mod('Nueva meta')")+bt("Metas activas ▾"),T(["Nombre","Inicio","Fin","Usuario","Progreso","Meta","Acciones"],S.goals.map(g=>[esc(g.name),esc(g.start),esc(g.end),"",money(g.progress),money(g.target),""]))),"Metas activas"],
+products:()=>[H("Productos "+bt("+ Agregar producto","javascript:mod('Nuevo producto')"),"",T(["#","SKU","Producto","Línea de producto","Imagen","Descripción","Precio","Existencia","Activo","Acciones"],S.products.map((p,i)=>[i+1,esc(p.sku),esc(p.name),esc(p.line),"▣",esc(p.description),money(p.price)+" MXN",p.stock,p.active?"✔":"",`<span class=bt onclick="mod('Editar producto',null,${p.id})">Editar</span>`]))),"Productos"],
+documents:()=>[H("Documentos","",(S.files||[]).length?T(["Archivo","Contacto","Tamaño","Subido por","Creado",""],(S.files||[]).map(f=>[`<a href="/api/files/${f.id}">${esc(f.name)}</a>`,`<a href="#prospect/${f.contact_id}">${esc((S.contacts.find(c=>c.id==f.contact_id)||{}).name||"—")}</a>`,peso(f.size),esc((S.users.find(u=>u.id==f.uploaded_by)||{}).name||"—"),fmt(f.created),`<a href="javascript:borrarArchivo(${f.id})" style="color:#d9534f">✕</a>`])):`<div class=emp>Todavía no hay archivos. Súbelos desde la ficha de cada cliente.</div>`),"Documentos"],
+project_files:()=>[H("Archivos de oportunidades","",(()=>{
+const fa=(S.files||[]).filter(f=>f.opp_id);
+return fa.length?T(["Archivo","Oportunidad","Cliente","Tamaño","Subido por","Creado",""],fa.map(f=>{
+const o=(S.opps||[]).find(x=>x.id==f.opp_id)||{},ct=(S.contacts||[]).find(x=>x.id==f.contact_id)||{};
+return[`<a href="/api/files/${f.id}">${esc(f.name)}</a>`,
+esc(o.name||"—"),
+ct.id?`<a href="#prospect/${ct.id}">${esc(ct.name||"—")}</a>`:"—",
+peso(f.size),esc((S.users.find(u=>u.id==f.uploaded_by)||{}).name||"—"),fmt(f.created),
+`<a href="javascript:borrarArchivo(${f.id})" style="color:#d9534f" title="Eliminar">✕</a>`]})):
+`<div class=emp>Todavía no hay archivos ligados a una oportunidad. Súbelos desde la ficha del cliente, eligiendo la oportunidad en la lista de al lado del archivo.</div>`})()),"Adjuntos"],
+reporting:()=>[`<h1>Reportes</h1><hr><div class=cards>${REP.map(x=>`<div><a href="#rep/${x[0]}">${x[1]}</a><p>${x[2]}</p></div>`).join("")}</div>`,"Reportes"],
+};
+if(r=="cot")return[cotDoc(+a||0),"Cotizaciones|#quoted|Documento"];
+if(r=="coted")return[cotEdit(a),"Cotizaciones|#quoted|"+(+a?"Editar":"Nueva")];
+if(r=="buscar")return[buscar(),"Buscar"];
+if(r=="worklist")return WL_VER(+a||0);
+if(r=="correo")return[correo(a),"Correo"];
+if(r=="rep"){const x=REP.find(q=>q[0]==a)||REP[0];return[H(x[1],"",`<p style="color:#777">${esc(x[2])}</p>`+REPORTE(x[0])+`<p><a href="#reporting">Regresar a Reportes</a></p>`,"Reportes|#reporting|"+x[1]),x[1]].slice(0,2).concat([`Reportes|#reporting|${x[1]}`])}
+if(r=="prospect"){const[b,n]=view(+a||0);return[b,"Prospectos|#prospects|"+n]}
+if(r=="cfg"||r=="prof"){const m=r=="cfg"?cfg:prof,k=a||(r=="cfg"?"general":"perfil"),[t,b,x]=m[k]();return[`<div class=lay>${SIDE(r=="cfg"?CF:PF,k,r)}<div><div class=hd><h1>${t}</h1><div>${x||""}</div></div>${b}</div></div>`,(r=="cfg"?"Configuración":"Perfil")]}
+return R[r]?R[r]():R.dashboard()}
+function route(){const[r,a]=(location.hash.slice(1)||"dashboard").split("/"),[body,c]=page(r,a),on=r=="dashboard"?"dashboard":/^(campaign|email|auto|follow|work|mail)/.test(r)?"campaigns":r=="prospect"||r=="prospects"?"prospects":r=="clients"?"clients":/^(projects|sold|overdue|today|scheduled)$/.test(r)?"projects":r=="reporting"||r=="rep"?"reporting":"",cr=(c||"").split("|"),
+crumb=r=="dashboard"?`<li><b>Dashboard</b></li>`:`<li><a href="#dashboard">Dashboard</a></li>`+(cr.length>1?`<li><a href="${cr[1]}">${cr[0]}</a></li><li>${cr[2]}</li>`:`<li>${cr[0]}</li>`);
+$("#app").innerHTML=`<nav><div class=w><a class=brand href="#dashboard"><img src="logo-rocal.png" alt="ROCAL"></a>${NAV.map(([k,t])=>k=="campaigns"?`<div class=dd><a class="${on==k?"on":""}" href="#campaigns" tabindex=0>♨ ${t} ▾</a><div>${CAMP.map(x=>x?`<a href="#${x[0]}">${x[1]}</a>`:"<hr>").join("")}</div></div>`:`<a class="${on==k?"on":""}" href="#${k}">${t}</a>`).join("")}<span class=sp></span><a href="#notifications">🔔<span class=bd>${ACT.length}</span></a><div class=dd><a tabindex=0>＋</a><div><a onclick="mod('Nuevo Cliente')">Cliente</a><a onclick="mod('Nuevo Prospecto')">Prospecto</a><hr><a onclick="mod('Nueva oportunidad')">+ Oportunidad Rápida</a><a href="#coted/nueva">+ Cotización</a></div></div><a href="#buscar" title="Buscar en todo el CRM">⌕</a><div class="dd r"><a tabindex=0>☺ ▾</a><div><a href="#prof/perfil">Mi cuenta</a><a href="#cfg/general">Configuración</a><hr><a href="#goals">Metas</a><a href="#products">Productos</a><a href="#documents">Documentos</a><a href="#project_files">Adjuntos</a><hr><a onclick="out()">Salir</a></div></div></div></nav>
+${PRUEBAS()?`<div class=pru>ENTORNO DE PRUEBAS (${esc(ME.entorno)}) · lo que hagas aquí no afecta a los clientes reales y no sale ningún correo</div>`:""}${OFF?`<div class=al style="margin:0;text-align:center;border-radius:0">Sin conexión: mostrando los últimos datos guardados (solo lectura)</div>`:""}<main class=w><div class=bc><div class=lg><img src="/icon-192.png" alt="ROCAL"></div><ol><li><b>CC ROCAL MX</b></li>${crumb}</ol></div>${body}</main><footer><div class=w><span>© CONSULTORÍA Y CONSTRUCCIONES ROCAL — 2026</span><span>Sistema interno de gestión comercial</span></div></footer>`;window.scrollTo(0,0)}
+let Q="",F={a:"",s:""};
+const srch=()=>{Q=$("#q").value.trim().toLowerCase();route()},sbar=()=>`<input id=q value="${esc(Q)}" onkeydown="if(event.key=='Enter')srch()" style="width:260px;display:inline-block"> <a class=bt href="javascript:srch()">Buscar</a> <a class=bt href="javascript:mod('Filtros')">Filtros${F.a||F.s?" ●":""}</a>`,
+ftl=(rows,ix)=>rows.filter(r=>{const c=S.contacts.find(x=>x.id==r[ix])||{};return(!Q||[c.name,c.email,c.phone,c.cell,c.position,c.city,c.state,c.source,c.notes].join(" ").toLowerCase().includes(Q))&&(!F.a||c.assigned==F.a)&&(!F.s||c.source==F.s)}),
+refresh=async()=>{try{await load()}catch(e){}route()},
+setStage=async(id,v)=>{try{await api("/api/opps/"+id,"PUT",{stage:v});await refresh()}catch(e){alert(e)}},
+qStage=async(id,v)=>{try{await api("/api/quotes/"+id+"/stage","POST",{stage:v});await refresh()}catch(e){alert(e)}},
+stSel=o=>`<select onchange="setStage(${o.id},this.value)">${ST.map(s=>`<option ${s[0]==o.stage?"selected":""}>${esc(s[0])}</option>`).join("")}</select>`,
+qSel=q=>`<select onchange="qStage(${q.id},this.value)">${["Enviada","Aprobada","Rechazada"].map(x=>`<option ${x==q.stage?"selected":""}>${x}</option>`).join("")}</select>`,
+opTable=l=>T(["Oportunidad","Tipo de Oportunidad","Etapa de Venta","Cliente","Proyección","Moneda","Último Asignado","Última Actualización","Tipo de Acción"],l.map(o=>{const c=S.contacts.find(x=>x.id==o.contact_id)||{};return[esc(o.name),cl(o.kind||"Venta","Grupo"),cl(o.stage||stg(o.stage),sc(o.stage)),esc(c.name),money(o.projection),o.currency,esc((S.users.find(u=>u.id==o.assigned)||{}).name),fmt(o.updated),VER(c.id)]})),
+delU=async id=>{if(confirm("¿Eliminar este usuario? Sus registros pasarán a tu cuenta.")){try{await api("/api/users/"+id,"DELETE");await refresh()}catch(e){alert(e)}}},
+stSave=async id=>{try{await api("/api/stages/"+id,"PUT",{name:$("#sn"+id).value,type:$("#sty"+id).value});await load()}catch(e){alert(e)}},
+srSave=async(id,v)=>{try{await api("/api/sources/"+id,"PUT",{name:v});await load()}catch(e){alert(e)}},
+hSave=async id=>{try{await api("/api/schedules/"+id,"PUT",{name:$("#hn"+id).value,start:$("#hi"+id).value,end:$("#hf"+id).value,days:$("#hd"+id).value});await load()}catch(e){alert(e)}},
+trRest=async id=>{try{await api("/api/contacts/"+id+"/restore","POST");await refresh()}catch(e){alert(e)}},
+trDel=async id=>{if(confirm("¿Eliminar para siempre? No se puede deshacer, y se borran también sus oportunidades, acciones y notas.")){try{await api("/api/contacts/"+id+"/purge","DELETE");await refresh()}catch(e){alert(e)}}},
+cfgNew=async t=>{try{await api("/api/"+t,"POST",t=="stages"?{name:"Nueva etapa",type:"Seguimiento",pos:S.stages.length}:t=="schedules"?{name:"Nuevo horario",start:"09:00:00",end:"14:00:00",days:"De Lunes a Sábado"}:{name:"Nueva fuente"});await refresh()}catch(e){alert(e)}},
+cfgDel=async(t,id)=>{if(confirm("¿Eliminar?")){try{await api("/api/"+t+"/"+id,"DELETE");await refresh()}catch(e){alert(e)}}};
+addEventListener("hashchange",()=>route());
+// El aviso de entorno tambien ANTES de entrar. Dentro de la app lo pinta
+// PRUEBAS() con los datos del usuario, pero en la pantalla de acceso todavia
+// no hay usuario: las dos se ven identicas y es justo donde uno se equivoca de
+// direccion y teclea la contrasena de produccion en otro lado, o al reves.
+function avisoEntorno(){fetch("/api/health").then(r=>r.json()).then(h=>{
+if(!h.entorno||/^produc/.test(h.entorno)||document.querySelector(".pruf"))return;
+const d=document.createElement("div");d.className="pru pruf";
+d.textContent=`Entorno de pruebas · no es el CRM de los clientes`;
+document.body.prepend(d)}).catch(()=>{})}
+function login(){avisoEntorno();$("#app").innerHTML=`<div class=lgw><div class=lgp><div class=rej></div><img class=marca src="marca-rocal.png" alt=""><div class=dentro><img class="firma sube" src="logo-rocal.png" alt="CONSULTORIA Y CONSTRUCCIONES ROCAL"><span class="hr raya"></span><p class="ley sube" style="animation-delay:120ms">Sistema interno de <b>gestión comercial</b>: clientes, oportunidades y cotizaciones en un solo lugar.</p></div><div class="sello sube" style="animation-delay:260ms">Consultoría y Construcciones · México</div></div><div class=lgf><div class=lgc><p class="ceja sube">Acceso</p><h1 class=sube style="animation-delay:60ms">Hola de <b>nuevo</b></h1><p class="pie sube" style="animation-delay:100ms">Entra con tu cuenta para continuar.</p><label class=sube style="animation-delay:150ms">Correo<input id=em type=email autocomplete=username autofocus></label><label class=sube style="animation-delay:200ms">Contraseña<input id=pw type=password autocomplete=current-password><span class=ojo onclick="verClave(this)">ver</span></label><button id=lg class="lgb sube" style="animation-delay:250ms">Entrar <span class=fl>→</span></button><p id=er class=err></p><p class="nota sube" style="animation-delay:300ms">¿No puedes entrar? Pide al administrador que revise tu cuenta.</p></div></div></div>`;const er=$("#er"),bt=$("#lg");const go=async()=>{if(bt.disabled)return;er.classList.remove("se");bt.disabled=true;bt.innerHTML="Entrando…";try{ME=await api("/api/login","POST",{email:$("#em").value,password:$("#pw").value});await load();route()}catch(e){bt.disabled=false;bt.innerHTML='Entrar <span class=fl>→</span>';er.textContent=typeof e=="string"?e:"No se pudo conectar con el servidor";er.classList.add("se");$("#pw").focus()}};bt.onclick=go;$("#em").onkeydown=$("#pw").onkeydown=e=>{if(e.key=="Enter")go()}}
+addEventListener("online",()=>location.reload());
+(async()=>{try{ME=await api("/api/me");await load();route()}catch(e){let c;try{c=JSON.parse(localStorage.crm)}catch(x){}if(e!==401&&c&&c.me){ME=c.me;S=c.S;OFF=true;adapt();route()}else login()}})();
+
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+</script></body></html>
