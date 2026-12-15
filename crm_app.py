@@ -1,5 +1,5 @@
 """CRM ROCAL - backend Flask + SQLite. Uso: python app.py  ->  http://localhost:8000"""
-import os, io, re, csv, smtplib, sqlite3, secrets
+import os, io, re, csv, json, smtplib, sqlite3, secrets
 from email.message import EmailMessage
 from datetime import datetime, timedelta
 from flask import Flask, request, jsonify, session, g, send_from_directory, Response
@@ -40,7 +40,7 @@ def secret_key():
 app = Flask(__name__, static_folder=os.path.join(BASE, "public"), static_url_path="")
 app.secret_key = secret_key()
 app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax", SESSION_COOKIE_SECURE=ON_VERCEL,
-                  PERMANENT_SESSION_LIFETIME=timedelta(days=30), MAX_CONTENT_LENGTH=4 * 1024 * 1024)
+                  PERMANENT_SESSION_LIFETIME=timedelta(days=int(os.environ.get("CRM_SESION_DIAS", "365"))), MAX_CONTENT_LENGTH=4 * 1024 * 1024)
 
 
 class Conn:
@@ -160,6 +160,18 @@ CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; "
 def muy_grande(_):
     """Sin esto el navegador recibe un HTML de Werkzeug y la app muestra "413"."""
     return jsonify(error="El archivo pasa de 4 MB. Comprímelo o súbelo en partes."), 413
+
+
+@app.errorhandler(Exception)
+def falla(e):
+    from werkzeug.exceptions import HTTPException
+    if isinstance(e, HTTPException):
+        return e
+    import traceback
+    traceback.print_exc()
+    if request.path.startswith("/api/"):
+        return jsonify(error=f"Error interno del servidor ({type(e).__name__}): {str(e)[:120]}"), 500
+    return "Error interno del servidor", 500
 
 
 @app.after_request
@@ -522,7 +534,8 @@ def state():
     d = {}
     for t in T:
         if t == "contacts":
-            d[t] = rows(f"select * from contacts where deleted=0{suyo} order by updated desc")
+            vis = "" if jefe else (" and (assigned=%d or id in (select contact_id from actions where assigned=%d and done=0))" % (uid, uid))
+            d[t] = rows(f"select * from contacts where deleted=0{vis} order by updated desc")
         elif t in OWNED:
             d[t] = rows(f"select * from {t} where 1=1{suyo} order by id")
         elif t == "stages":
@@ -615,15 +628,63 @@ def qcols(d):
     return ",".join(f'"{k}"' for k in d)
 
 
+def _tipos():
+    """tabla -> {columna: tipo}, leído de COLS. Sirve para convertir lo que manda el navegador."""
+    out = {}
+    for t, spec in COLS.items():
+        for col in spec.split(","):
+            tk = col.split()
+            out.setdefault(t, {})[tk[0]] = tk[1] if len(tk) > 1 and tk[1] != "default" else "text"
+    out.setdefault("contacts", {})["group_id"] = "integer"
+    return out
+
+
+TIPOS = _tipos()
+
+
+class Dato(ValueError):
+    pass
+
+
+def normaliza(t, d, crear):
+    """Los formularios mandan todo como texto. SQLite lo perdona; Postgres no:
+    un Grupo vacio ('') en una columna integer provocaba el error 500 al crear
+    clientes. Aqui '' pasa a NULL (o se omite al crear), los numeros se
+    convierten y los dict/list se guardan como JSON."""
+    tipos = TIPOS.get(t, {})
+    for k in list(d):
+        tp, v = tipos.get(k, "text"), d[k]
+        if tp in ("integer", "real"):
+            if v is None or (isinstance(v, str) and not v.strip()):
+                if crear:
+                    del d[k]
+                else:
+                    d[k] = None
+                continue
+            try:
+                d[k] = int(float(v)) if tp == "integer" else float(v)
+            except (TypeError, ValueError):
+                raise Dato(f"El campo «{k}» debe ser un número")
+        elif isinstance(v, (dict, list)):
+            d[k] = json.dumps(v, ensure_ascii=False)
+    return d
+
+
 @app.post("/api/<t>")
 def create(t):
     if t not in T or (t in ADMIN_ONLY and not admin()):
         return jsonify(error="No permitido"), 403
     d = clean(t, request.get_json(silent=True) or {})
+    try:
+        normaliza(t, d, True)
+    except Dato as e:
+        return jsonify(error=str(e)), 400
     if t == "contacts" and not (d.get("company") or d.get("first")):
         return jsonify(error="El nombre es requerido"), 400
     if t in OWNED and not admin():
         d["assigned"] = session["uid"]  # el vendedor solo se asigna a sí mismo
+    elif t in OWNED and not d.get("assigned"):
+        d["assigned"] = session["uid"]  # el admin que no elige a nadie se queda el registro
     if t == "opps" and not d.get("stage"):
         # Sin etapa la lista pintaba "null" y los filtros no la encontraban.
         e = db().one("select name from stages order by pos,id limit 1")
@@ -655,8 +716,14 @@ def update(t, i):
     if not can_touch(t, i):
         return jsonify(error="Ese registro está asignado a otro usuario"), 403
     d = clean(t, request.get_json(silent=True) or {})
+    try:
+        normaliza(t, d, False)
+    except Dato as e:
+        return jsonify(error=str(e)), 400
     if t in OWNED and not admin():
         d.pop("assigned", None)  # no puede pasárselo a otro ni quitárselo
+    elif t in OWNED and "assigned" in d and not d["assigned"]:
+        d.pop("assigned")        # un registro no puede quedar sin responsable
     old = db().one("select name from stages where id=?", (i,)) if t == "stages" else None
     etapa_antes = db().one("select stage,contact_id from opps where id=?", (i,)) if t == "opps" else None
     d["updated"] = now()
